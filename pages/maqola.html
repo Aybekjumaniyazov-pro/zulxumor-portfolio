@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">Ilmiy maqola — Zulxumor Amangeldiyeva</title>
+  <meta name="description" id="page-desc" content="Zulxumor Amangeldiyevaning ilmiy maqolasi bilan tanishing." />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+<!-- Reading Progress Bar -->
+<div class="progress-bar" id="progress-bar" role="progressbar" aria-label="O'qish jarayoni" aria-valuemin="0" aria-valuemax="100"></div>
+
+<!-- HEADER -->
+<header class="header solid" id="header" role="banner">
+  <div class="container">
+    <div class="header-inner">
+      <a href="../index.html" class="logo" aria-label="Bosh sahifaga qaytish"><span class="logo-dot"></span>Zulxumor</a>
+      <nav class="nav" role="navigation" aria-label="Asosiy navigatsiya">
+        <a href="../index.html" class="nav-link">Bosh sahifa</a>
+        <a href="maqolalar.html" class="nav-link active" aria-current="page">Ilmiy maqolalar</a>
+        <a href="sertifikatlar.html" class="nav-link">Sertifikatlar</a>
+        <a href="galereya.html" class="nav-link">Galereya</a>
+        <a href="../index.html#boglanish" class="nav-link nav-cta">Bog'lanish</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menyu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobile-nav" role="navigation">
+  <a href="../index.html" class="nav-link">Bosh sahifa</a>
+  <a href="maqolalar.html" class="nav-link active">Ilmiy maqolalar</a>
+  <a href="sertifikatlar.html" class="nav-link">Sertifikatlar</a>
+  <a href="galereya.html" class="nav-link">Galereya</a>
+  <a href="../index.html#boglanish" class="nav-link">Bog'lanish</a>
+</nav>
+
+<!-- ARTICLE CONTENT -->
+<div style="padding-top: calc(var(--header-height) + var(--space-4));" aria-live="polite">
+  <div class="container">
+
+    <!-- Back + Breadcrumb -->
+    <div style="display: flex; align-items: center; gap: var(--space-2); margin-bottom: var(--space-4); flex-wrap: wrap;">
+      <a href="maqolalar.html" class="back-btn" aria-label="Barcha maqolalarga qaytish">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+        Barcha maqolalar
+      </a>
+      <span style="color: var(--color-border);" aria-hidden="true">·</span>
+      <span style="font-size: var(--fs-xs); color: var(--color-text-secondary);" id="breadcrumb-title" aria-label="Joriy maqola nomi">Maqola</span>
+    </div>
+
+    <!-- Layout -->
+    <div class="article-layout" id="article-container">
+
+      <!-- Main -->
+      <main class="article-main" id="article-main" aria-label="Maqola tafsilotlari">
+
+        <!-- Tags row -->
+        <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: var(--space-3);" id="article-tags-row">
+          <!-- injected by JS -->
+        </div>
+
+        <!-- Title -->
+        <h1 class="article-title" id="article-title">Yuklanmoqda...</h1>
+
+        <!-- Meta bar -->
+        <div class="article-meta-bar" role="list" aria-label="Maqola ma'lumotlari" id="article-meta-bar">
+          <!-- injected by JS -->
+        </div>
+
+        <!-- Abstract -->
+        <div id="abstract-section">
+          <h2 class="article-section-title" style="margin-top: var(--space-4);">
+            Annotatsiya / Abstract
+          </h2>
+          <p class="article-abstract" id="article-abstract"></p>
+        </div>
+
+        <!-- Keywords -->
+        <div id="keywords-section" style="margin-bottom: var(--space-4);">
+          <h3 style="font-size: var(--fs-sm); font-weight: 700; margin-bottom: var(--space-2); color: var(--color-text);">Kalit so'zlar / Keywords</h3>
+          <div class="research-keywords" id="article-keywords-wrap"></div>
+        </div>
+
+        <!-- PDF Viewer -->
+        <div id="pdf-section">
+          <h2 class="article-section-title" style="margin-bottom: var(--space-2);">Maqolani o'qish</h2>
+          <div class="article-pdf-viewer" id="pdf-viewer-wrap">
+            <iframe id="pdf-iframe" src="" width="100%" height="600" title="Maqola PDF" aria-label="PDF viewer" loading="lazy"></iframe>
+          </div>
+        </div>
+
+      </main>
+
+      <!-- Sidebar -->
+      <aside class="article-sidebar" id="article-sidebar" aria-label="Maqola tafsilotlari">
+
+        <!-- Actions -->
+        <div class="sidebar-card">
+          <div class="sidebar-card-title">Harakatlar</div>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <a id="sidebar-download" href="" target="_blank" rel="noopener" class="btn btn-primary" style="font-size: 14px; padding: 12px 20px; justify-content: center;" aria-label="Maqolani yuklab olish">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Yuklab olish
+            </a>
+            <a href="maqolalar.html" class="btn btn-secondary" style="font-size: 14px; padding: 12px 20px; justify-content: center;" aria-label="Barcha maqolalar ro'yxati">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+              Orqaga
+            </a>
+          </div>
+        </div>
+
+        <!-- DOI -->
+        <div class="sidebar-card" id="doi-card" style="display: none;">
+          <div class="sidebar-card-title">DOI / Havola</div>
+          <div class="doi-box" id="sidebar-doi"></div>
+          <a id="doi-link" href="" target="_blank" rel="noopener" class="btn btn-ghost" style="margin-top: 10px; font-size: 13px; padding: 8px 16px; display: inline-flex;" aria-label="DOI havolasini ochish">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Manba ochish
+          </a>
+        </div>
+
+        <!-- Author -->
+        <div class="sidebar-card">
+          <div class="sidebar-card-title">Muallif</div>
+          <div style="display: flex; align-items: center; gap: 12px;">
+            <img src="../assets/images/Main.jpg" alt="Zulxumor Amangeldiyeva profil rasmi" width="44" height="44" style="width: 44px; height: 44px; border-radius: 50%; object-fit: cover; flex-shrink: 0;" />
+            <div>
+              <div style="font-size: var(--fs-sm); font-weight: 700; color: var(--color-text);">Amangeldiyeva Zulxumor</div>
+              <div style="font-size: var(--fs-xxs); color: var(--color-text-secondary); margin-top: 2px;">Nizomiy nomidagi O'zMPU, TMJ 301-guruh</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Related articles -->
+        <div class="sidebar-card">
+          <div class="sidebar-card-title">Boshqa maqolalar</div>
+          <div style="display: flex; flex-direction: column; gap: 8px;" id="related-articles">
+            <!-- injected -->
+          </div>
+          <a href="maqolalar.html" class="btn btn-ghost" style="margin-top: var(--space-2); font-size: 13px; padding: 8px 16px; display: flex; justify-content: center;" aria-label="Barchasi">Barchasini ko'rish</a>
+        </div>
+
+      </aside>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo" style="margin-top: var(--space-8);">
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="footer-brand"><span class="logo-dot"></span>Zulxumor Amangeldiyeva</div><p class="footer-desc">Nizomiy nomidagi O'zMPU · 3-kurs talabasi</p></div>
+      <div><div class="footer-heading">Navigatsiya</div><nav class="footer-links" role="navigation"><a href="../index.html" class="footer-link">Bosh sahifa</a><a href="maqolalar.html" class="footer-link">Ilmiy maqolalar</a><a href="sertifikatlar.html" class="footer-link">Sertifikatlar</a></nav></div>
+      <div><div class="footer-heading">Aloqa</div><div class="footer-links"><a href="mailto:amangeldiyevazuliy@gmail.com" class="footer-link">Email</a><a href="https://t.me/amangeldiyeva_zulxumor" target="_blank" rel="noopener noreferrer" class="footer-link">Telegram</a></div></div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2026 Zulxumor Amangeldiyeva</span>
+      <button class="footer-back-top" aria-label="Tepaga qaytish" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+        Tepaga
+      </button>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ==================== ARTICLES DATA ====================
+const articles = {
+  1: {
+    lang: 'uz', langLabel: "O'zbek",
+    conference: "NEW RENAISSANCE · Vol 3, Issue 5 · 2026",
+    title: "TEXNIK MEXANIKA FANINI O'QITISH JARAYONIDA ZAMONAVIY AXBOROT TEXNOLOGIYALARIDAN FOYDALANISHNING O'RNI VA AHAMIYATI",
+    authors: "Ashirmatova Shaxrizoda Sharifjon qizi, Amangeldiyeva Zulxumor Abduali qizi",
+    abstract: "Ushbu ishda texnik mexanika fanini o'qitishda zamonaviy axborot texnologiyalaridan foydalanishning ahamiyati yoritilgan. Tadqiqotda raqamli ta'lim vositalari, interaktiv dasturlar, 3D modellashtirish, virtual laboratoriyalar va simulyatsiya tizimlarining o'quv jarayoniga ta'siri tahlil qilingan. Mazkur texnologiyalar o'quvchilarning nazariy bilimlarini mustahkamlash, amaliy ko'nikmalarini rivojlantirish hamda mustaqil fikrlash qobiliyatini oshirishga xizmat qilishi ko'rsatib o'tilgan. Shuningdek, o'qituvchining darsni innovatsion usullarda tashkil etish imkoniyatlari ham yoritilgan.",
+    keywords: ["Texnik mexanika", "Zamonaviy axborot texnologiyalari", "Raqamli ta'lim", "3D modellashtirish", "Virtual laboratoriya", "Simulyatsiya", "Interaktiv o'qitish"],
+    doi: "doi.org/10.5281/zenodo.20157369",
+    doiLink: "https://doi.org/10.5281/zenodo.20157369",
+    pdf: "../assets/pdf/100-102.pdf",
+    org: "Nizomiy nomidagi O'zMPU, Professional ta'lim fakulteti"
+  },
+  2: {
+    lang: 'uz', langLabel: "O'zbek",
+    conference: "TADQIQOTLAR Journal · ISSN:3030-3613",
+    title: "QAYTA TIKLANUVCHI ENERGIYA MANBALARI",
+    authors: "Amangeldiyeva Zulxumor Abduali qizi",
+    abstract: "Mazkur maqola qayta tiklanuvchi energiya manbalari — quyosh va shamol energiyasining mohiyati hamda ularning bugungi kundagi dolzarbligini yoritishga bag'ishlangan. Unda muqobil energiya manbalarining tabiiy resurslarni tejashdagi o'rni, atrof-muhitni muhofaza qilishdagi ahamiyati hamda energiya ta'minotidagi barqarorlikni ta'minlashdagi roli tahlil qilinadi. Shuningdek, quyosh va shamol energiyasidan foydalanish texnologiyalarining ishlash tamoyillari, ularning afzallik va kamchiliklari hamda amaliy qo'llanish imkoniyatlari ko'rib chiqiladi. Maqola yakunida qayta tiklanuvchi energiya manbalarining istiqbollari va ularni keng joriy etish zarurati haqida xulosalar beriladi.",
+    keywords: ["Muqobil energiya", "Qayta tiklanadigan manbalar", "Quyosh nurlanishi", "Shamol kuchi", "Yashil texnologiyalar", "Energetik samaradorlik", "Toza energiya"],
+    doi: "ISSN:3030-3613",
+    doiLink: null,
+    pdf: "../assets/pdf/112-114.pdf",
+    org: "Nizomiy nomidagi O'zMPU, Professional ta'lim va sa'nat fakulteti"
+  },
+  3: {
+    lang: 'uz', langLabel: "O'zbek",
+    conference: "TADQIQOTLAR Journal",
+    title: "SUN'IY INTELLEKTNING TEXNIKA VA MUHANDISLIK SOHASIDA QO'LLANILISHI",
+    authors: "Ashirmatova Shaxrizoda Sharifjon qizi, Amangeldiyeva Zulxumor Abduali qizi",
+    abstract: "Mazkur maqolada sun'iy intellekt texnologiyalarining texnika va muhandislik sohasida qo'llanilish yo'nalishlari va ularning amaliy ahamiyati yoritilgan. Sun'iy intellekt asosidagi tizimlar ishlab chiqarish jarayonlarini avtomatlashtirish, muhandislik loyihalarini optimallashtirish hamda murakkab texnik masalalarni tez va aniq hal etishda muhim vosita hisoblanadi. Shuningdek, maqolada aqlli boshqaruv tizimlari, robototexnika va zamonaviy sanoat texnologiyalarida sun'iy intellektdan foydalanishning samaradorligi tahlil qilingan.",
+    keywords: ["Sun'iy intellekt", "Muhandislik texnologiyalari", "Avtomatlashtirish tizimlari", "Robototexnika", "Aqlli boshqaruv", "Sanoat innovatsiyalari"],
+    doi: "TADQIQOTLAR Journal",
+    doiLink: null,
+    pdf: "../assets/pdf/113-115.pdf",
+    org: "Nizomiy nomidagi O'zMPU, Professional ta'lim va sa'nat fakulteti"
+  },
+  4: {
+    lang: 'uz', langLabel: "O'zbek",
+    conference: "ILM-FAN XABARNOMASI · ISSN: 3030-3931 · Vol 13, Issue 2 · 2026",
+    title: "O'QITUVCHI VA O'QUVCHI MUNOSABATLARINING PSIXOLOGIK JIHATLARI",
+    authors: "Ashirmatova Shaxrizoda Sharifjonqizi, Amangeldiyeva Zulxumor Abduali qizi",
+    abstract: "Mazkur tezisda o'qituvchi va o'quvchi o'rtasidagi munosabatlarning psixologik asoslari o'rganiladi. Ta'lim jarayonida shakllanadigan o'zaro aloqa, muloqot madaniyati hamda emotsional-psixologik muhitning o'quvchi shaxsiga ta'siri tahlil qilinadi. O'qituvchining pedagogik yondashuvi, sabr-toqati va kommunikativ qobiliyatlari o'quvchilarning bilim olishga bo'lgan qiziqishi va faolligini oshirishda muhim omil ekani ko'rsatib beriladi. Shuningdek, ijobiy psixologik muhitni shakllantirish orqali ta'lim samaradorligini oshirish yo'llari yoritiladi.",
+    keywords: ["O'qituvchi", "O'quvchi", "Psixologik munosabat", "Pedagogika", "Motivatsiya", "Ta'lim samaradorligi"],
+    doi: "doi.org/10.5281/zenodo.20255882",
+    doiLink: "https://doi.org/10.5281/zenodo.20255882",
+    pdf: "../assets/pdf/1999-2000.pdf",
+    org: "Nizomiy nomidagi O'zMPU, Professional ta'lim va sa'nat fakulteti"
+  },
+  5: {
+    lang: 'uz', langLabel: "O'zbek",
+    conference: "TA'LIM, TARBIYA VA INNOVATSIYALAR · Vol 2, No 9",
+    title: "C++ TILIDA MANTIQIY OPERATORLAR VA ULARNING QO'LLANILISHI",
+    authors: "Ashirmatova Shaxrizoda Sharifjon qizi, Amangeldiyeva Zulxumor Abduali qizi",
+    abstract: "Ushbu maqolada C++ dasturlash tilidagi mantiqiy operatorlar (&&, ||, !), ularning ishlash prinsiplari, qo'llanilishi hamda dasturlashdagi ahamiyati batafsil yoritilgan. Mantiqiy operatorlar yordamida bir nechta shartlarni birlashtirish, qisqa baholash (short-circuit evaluation) xususiyatidan foydalanish, shuningdek, ularni shartli operatorlar va takrorlash operatorlari bilan uyg'un holda qo'llash orqali algoritmlarni tushunarli va samarali yozish usullari ko'rsatib berilgan.",
+    keywords: ["C++", "Mantiqiy operatorlar", "&&", "||", "Shartli operatorlar", "Algoritm", "Dasturlash"],
+    doi: "TA'LIM, TARBIYA VA INNOVATSIYALAR",
+    doiLink: null,
+    pdf: "../assets/pdf/214-220 (1).pdf",
+    org: "Nizomiy nomidagi O'zMPU, Professional ta'lim fakulteti"
+  },
+  6: {
+    lang: 'en', langLabel: "English",
+    conference: "Ethiopian International Journal of Multidisciplinary Research · pISSN:2349-5707 · 2026",
+    title: "THE SOCIO-ECONOMIC AND ENVIRONMENTAL CONSEQUENCES OF THE ARAL SEA DISASTER: CHALLENGES AND SOLUTIONS",
+    authors: "Ilkhamova Iroda Nuritdinovna, Amangeldiyeva Zulxumor",
+    abstract: "This article provides a comprehensive analysis of the socio-economic and environmental consequences of the Aral Sea disaster. The study examines the degradation of the natural environment resulting from the reduction of water levels in the region, the intensification of desertification processes, and the extent of atmospheric and soil pollution, as well as their impact on public health. In addition, the research explores widespread economic issues such as unemployment, migration, declining agricultural productivity, and infrastructure challenges. The article evaluates the effectiveness of international organizations, government programs, and regional initiatives, and proposes advanced solutions aimed at ensuring the sustainable development of the Aral Sea region.",
+    keywords: ["Aral Sea disaster", "Socio-economic consequences", "Environmental crisis", "Desertification", "Sustainable development", "Regional initiatives"],
+    doi: "pISSN:2349-5707 · eISSN:2349-5715 · Vol:13, Issue2",
+    doiLink: null,
+    pdf: "../assets/pdf/218-221'.pdf",
+    org: "Nizami National Pedagogical University of Uzbekistan, Faculty of Professional Education and Art"
+  },
+  7: {
+    lang: 'en', langLabel: "English",
+    conference: "London International Monthly Conference · World Science Publishing LTD · November 2025",
+    title: "PEDAGOGICAL TECHNOLOGIES IN VOCATIONAL EDUCATION AND THEIR APPLICATION",
+    authors: "Amangeldiyeva Zulxumor",
+    abstract: "This article analyzes modern types of pedagogical technologies in the field of professional education, their application, and effectiveness in the educational process. Pedagogical technologies play a significant role in enhancing students' knowledge, skills, and competencies. The article highlights innovative approaches aimed at optimizing the learning process, improving teaching methods, and enhancing the quality of education.",
+    keywords: ["Professional education", "Pedagogical technologies", "Educational effectiveness", "Learning process", "Teaching methods", "Educational innovations"],
+    doi: "World Science Publishing LTD, London, November 2025",
+    doiLink: null,
+    pdf: "../assets/pdf/234-236.pdf",
+    org: "Nizami named Uzbekistan National Pedagogical University, Faculty of Professional Education and Art"
+  },
+  8: {
+    lang: 'uz', langLabel: "O'zbek",
+    conference: "TANQIDIY NAZAR, TAHLILIY TAFAKKUR VA INNOVATSION G'OYALAR",
+    title: "ENERGETIKA VA EKOLOGIK TEXNOLOGIYALAR",
+    authors: "Ashirmatova Shaxrizoda Sharifjon qizi, Amangeldiyeva Zulxumor Abduali qizi",
+    abstract: "Ushbu ishda 'Energetika va ekologik texnologiyalar' yo'nalishi doirasida zamonaviy energiya tizimlarining rivojlanish jarayoni va ularning ekologik muhitga ta'siri tahlil qilingan. An'anaviy energiya manbalaridan foydalanish natijasida yuzaga keladigan ekologik muammolar hamda qayta tiklanuvchi energiya manbalarining afzalliklari yoritilgan. Shuningdek, energiya samaradorligini oshirish va tabiatga zarar yetkazmasdan ishlab chiqarishni yo'lga qo'yish imkoniyatlari ko'rib chiqilgan.",
+    keywords: ["Energetika tizimi", "Ekologik texnologiyalar", "Qayta tiklanuvchi energiya", "Energiya samaradorligi", "Barqaror rivojlanish", "Ekologik xavfsizlik"],
+    doi: "TANQIDIY NAZAR Journal",
+    doiLink: null,
+    pdf: "../assets/pdf/304-305 (1).pdf",
+    org: "Nizomiy nomidagi O'zMPU, Professional ta'lim fakulteti"
+  },
+  9: {
+    lang: 'en', langLabel: "English",
+    conference: "NizomiyMPU · May 2026",
+    title: "ENERGY-EFFICIENT TECHNOLOGIES AND THEIR ROLE IN INDUSTRY",
+    authors: "Amangeldiyeva Zulxumor (Group 301)",
+    abstract: "This study focuses on energy-efficient technologies and their significance in the industrial sector. It examines how modern industries are adopting innovative solutions to reduce energy consumption, improve production efficiency, and decrease operational costs. Special attention is given to the application of advanced equipment, automated control systems, renewable energy sources, and digital technologies such as artificial intelligence and IoT. The work also analyzes the environmental impact of industrial energy use and explains how energy-efficient approaches help reduce pollution and support sustainable development.",
+    keywords: ["Energy efficiency", "Industrial technology", "Sustainable development", "Energy-saving systems", "Automation", "Smart technologies", "Renewable energy", "IoT"],
+    doi: "NizomiyMPU · May 2026",
+    doiLink: null,
+    pdf: "../assets/pdf/304-308.pdf",
+    org: "National Pedagogical University of Uzbekistan named after Nizami"
+  },
+  10: {
+    lang: 'en', langLabel: "English",
+    conference: "IMJRD · eISSN2394-6334 · Impact factor: 8.854 · Vol 13, Issue 05 · 2026",
+    title: "TECHNICAL MAINTENANCE SYSTEM OF MACHINES AND MECHANISMS",
+    authors: "Amangeldiyeva Zulxumor (Group 301)",
+    abstract: "This article examines the principles and significance of the technical maintenance system applied to machines and mechanisms in industrial production. The main purpose of the study is to describe how properly organized maintenance activities contribute to improving equipment performance, reducing breakdowns, and ensuring continuous operation of technological processes. The paper explores the main types of maintenance, including preventive, scheduled, and corrective maintenance. It also considers modern approaches such as condition-based monitoring and predictive maintenance supported by digital technologies and automated control systems.",
+    keywords: ["Maintenance system", "Machines", "Mechanisms", "Reliability", "Preventive maintenance", "Predictive maintenance", "Digital technologies"],
+    doi: "eISSN2394-6334 · Impact factor: 8.854",
+    doiLink: null,
+    pdf: "../assets/pdf/422-425.pdf",
+    org: "National Pedagogical University of Uzbekistan named after Nizami"
+  },
+  11: {
+    lang: 'uz', langLabel: "O'zbek",
+    conference: "Vol 2 No 7 · May 2026",
+    title: "SANOAT ROBOTLARI ASOSIDA ISHLAB CHIQARISHNI AVTOMATLASHTIRISHNING ZAMONAVIY YONDASHUVLARI",
+    authors: "Ashirmatova Shaxrizoda Sharifjon qizi, Amangeldiyeva Zulxumor Abduali qizi",
+    abstract: "Ushbu maqolada sanoat robotlari asosida ishlab chiqarishni avtomatlashtirishning zamonaviy yondashuvlari tahlil qilingan. Unda sanoat robotlarining tuzilishi, ishlash prinsiplari hamda ishlab chiqarish jarayonlaridagi o'rni yoritib berilgan. Shuningdek, robotlardan foydalanishning asosiy afzalliklari, jumladan mehnat unumdorligini oshirish, mahsulot sifatini yaxshilash va ishlab chiqarish xarajatlarini kamaytirish masalalari ko'rib chiqilgan. Maqolada raqamlashtirish, sun'iy intellekt texnologiyalari, kollaborativ robotlar va moslashuvchan ishlab chiqarish tizimlari kabi zamonaviy yondashuvlar haqida ham fikr yuritilgan.",
+    keywords: ["Sanoat robotlari", "Avtomatlashtirish", "Ishlab chiqarish jarayoni", "Sun'iy intellekt", "Raqamlashtirish", "Kollaborativ robotlar"],
+    doi: "Vol 2 No 7 · May 2026",
+    doiLink: null,
+    pdf: "../assets/pdf/54-58.pdf",
+    org: "Nizomiy nomidagi O'zMPU, Professional ta'lim fakulteti"
+  },
+  12: {
+    lang: 'uz', langLabel: "O'zbek",
+    conference: "MODERN SCIENCE AND RESEARCH · ISSN: 2181-3906 · Vol 4, Issue 11 · UIF:8.2 · 2025",
+    title: "NONOTEXNOLOGIYANING KUNDALIK HAYOTDAGI QO'LLANILISHI",
+    authors: "Amangeldiyeva Zulxumor",
+    abstract: "Nanotexnologiyaning kundalik hayotdagi qo'llanilishi inson faoliyatining turli sohalarida muhim ahamiyat kasb etmoqda. Ushbu texnologiya yordamida mustahkam, yengil va uzoq muddatli materiallar yaratilmoqda. Tibbiyot sohasida nanotexnologiya dorilarni aniq joyga yetkazish, kasalliklarni erta aniqlash va davolash samaradorligini oshirishda qo'llaniladi. Maishiy texnikalarda esa energiya tejamkorlikni ta'minlash, suv va havoni tozalovchi filtrlar ishlab chiqishda muhim rol o'ynaydi. Shuningdek, kiyim-kechak, kosmetika, oziq-ovqat mahsulotlari va elektronika sohalarida ham nanotexnologiya qulaylik va sifatni oshirishga xizmat qilmoqda.",
+    keywords: ["Nanotexnologiya", "Kundalik hayot", "Tibbiyot", "Energiya tejamkorlik", "Elektronika", "Nanomateriallar", "Filtr"],
+    doi: "doi.org/10.5281/zenodo.17683829",
+    doiLink: "https://doi.org/10.5281/zenodo.17683829",
+    pdf: "../assets/pdf/672-675 (3).pdf",
+    org: "Nizomiy nomidagi O'zMPU, Professional ta'lim va sa'nat fakulteti"
+  },
+  13: {
+    lang: 'uz', langLabel: "O'zbek",
+    conference: "Ilmiy tadqiqotlar va ularning yechimlari jurnali · ISSN: 3060-4818",
+    title: "EKOLOGIK TOZA TEXNOLOGIYALARNI RIVOJLANTIRISH",
+    authors: "Amangeldiyeva Zulxumor (301-guruh)",
+    abstract: "Ushbu maqolada zamonaviy sanoat va jamiyat taraqqiyotida ekologik xavfsiz texnologiyalarni joriy etishning ahamiyati yoritilgan. Atrof-muhitni muhofaza qilish, tabiiy resurslardan oqilona foydalanish hamda zararli chiqindilarni kamaytirishga qaratilgan innovatsion yondashuvlar tahlil qilingan. Shuningdek, qayta tiklanuvchi energiya manbalari va energiya tejamkor usullarni ishlab chiqishning istiqbollari ko'rib chiqilgan. Tadqiqot natijalariga ko'ra, yashil texnologiyalarni keng qo'llash ekologik barqarorlikni ta'minlash va kelajak avlod uchun qulay muhit yaratishda muhim omil hisoblanadi.",
+    keywords: ["Barqaror rivojlanish", "Yashil energetika", "Resurs tejamkorlik", "Ekologik muvozanat", "Innovatsion yechimlar", "Chiqindilarni qayta ishlash"],
+    doi: "doi.org/10.5281/zenodo.20302786",
+    doiLink: "https://doi.org/10.5281/zenodo.20302786",
+    pdf: "../assets/pdf/759-762.pdf",
+    org: "Nizomiy nomidagi O'zMPU, Professional ta'lim va sa'nat fakulteti"
+  },
+  14: {
+    lang: 'uz', langLabel: "O'zbek",
+    conference: "PEDAGOGS Research Journal · ISSN: 2181-3027 · SJIF: 5.449",
+    title: "TEXNOLOGIYA FANI O'QITUVCHISI O'QUV JARAYONIGA TAYYORGARLIGI",
+    authors: "R.B.Daminova (dots.), Amangeldiyeva Zulxumor (301-guruh)",
+    abstract: "Mazkur maqolada texnologiya fani o'qituvchisining bugungi o'zgaruvchan ta'lim tizimidagi o'rni va uning zimmasidagi ma'naviy-huquqiy mas'uliyatlar doirasi tahlil qilinadi. Muallif o'qituvchini shunchaki dars beruvchi mutaxassis emas, balki o'quvchi xarakterini mehnat orqali shakllantiruvchi murabbiy sifatida ko'rsatib beradi. Lavozim majburiyatlarini quruq qoidalardan amaliyot sari talqin etish zarurati ta'kidlanadi.",
+    keywords: ["Pedagogik etika", "Mehnat tarbiyasi", "Lavozim majburiyatlari", "O'qituvchi mahorati", "Ijodiy yondashuv"],
+    doi: "ISSN: 2181-3027 · SJIF: 5.449",
+    doiLink: null,
+    pdf: "../assets/pdf/88-89 (2).pdf",
+    org: "Nizomiy nomidagi O'zMPU, Professional ta'lim va sa'nat fakulteti"
+  },
+  15: {
+    lang: 'uz', langLabel: "O'zbek",
+    conference: "TADQIQOTLAR Journal",
+    title: "O'QUVCHILARDA TEXNIK TAFAKKURNI RIVOJLANTIRISH YO'LLARI",
+    authors: "Amangeldiyeva Zulxumor Abduali qizi",
+    abstract: "Mazkur maqolada o'quvchilarda texnik tafakkurni rivojlantirishning pedagogik asoslari va samarali usullari yoritilgan. Texnik tafakkur o'quvchilarning texnika va texnologiyaga oid bilimlarini chuqurlashtirish, amaliy ko'nikmalarini shakllantirish hamda ijodiy yondashuvini rivojlantirishda muhim ahamiyatga ega. Maqolada texnologiya darslarida qo'llaniladigan zamonaviy o'qitish metodlari, jumladan amaliy topshiriqlar, loyihaviy ta'lim, muammoli vaziyatlar yaratish va axborot texnologiyalaridan foydalanish orqali texnik fikrlashni rivojlantirish yo'llari tahlil qilingan.",
+    keywords: ["Texnik tafakkur", "O'quvchilar", "Texnologiya ta'limi", "Loyihaviy faoliyat", "Innovatsion metodlar", "Mustaqil fikrlash"],
+    doi: "TADQIQOTLAR Journal",
+    doiLink: null,
+    pdf: "../assets/pdf/603.pdf",
+    org: "Nizomiy nomidagi O'zMPU, Professional ta'lim va sa'nat fakulteti"
+  },
+  16: {
+    lang: 'en', langLabel: "English",
+    conference: "'ILM-FAN VA INNOVATSIYA' Respublika Ilmiy-Amaliy Konferensiyasi · in-academy.uz",
+    title: "CURRENT STATE AND EXISTING PROBLEMS OF TECHNOLOGICAL EDUCATION",
+    authors: "R.B.Daminova (Associate Professor), Amangeldiyeva Zulxumor (Group 301)",
+    abstract: "This article analyzes the current state of technological education, its stages of development, and its role in the education system. It also examines the main problems encountered in organizing technological education, including the adequacy of material and technical resources, lack of modern equipment and resources, the qualification level of teachers, and the mismatch of curricula with modern requirements. The article substantiates ways to eliminate these problems, as well as the need to introduce innovative approaches and advanced foreign experience.",
+    keywords: ["Technological education", "Education system", "Innovation", "Practical skills", "Vocational training", "Modern technologies", "Curriculum"],
+    doi: "doi.org/10.5281/zenodo.19841646",
+    doiLink: "https://doi.org/10.5281/zenodo.19841646",
+    pdf: "../assets/pdf/Ilm-fan+2928.pdf",
+    org: "Nizami Tashkent State Pedagogical University"
+  },
+  17: {
+    lang: 'en', langLabel: "English",
+    conference: "'ILM-FAN VA INNOVATSIYA' Respublika Ilmiy-Amaliy Konferensiyasi · in-academy.uz",
+    title: "HISTORICAL DEVELOPMENT AND PROSPECTS OF TECHNOLOGY EDUCATION IN GENERAL SECONDARY SCHOOLS",
+    authors: "R.B.Daminova (Associate Professor), Amangeldiyeva Zulxumor (Group 301)",
+    abstract: "This article analyzes the formation, historical stages of development, and current condition of technology education in general secondary schools. It explains how the subject initially emerged as labor education focused on manual skills and gradually evolved through the integration of scientific and technological advancements. The article also examines existing challenges in teaching technology education and outlines future prospects, including the implementation of modern technologies, innovative teaching methods, and interdisciplinary approaches.",
+    keywords: ["Technology education", "Labor education", "Historical development", "Education system", "Innovation", "STEAM", "Digital skills"],
+    doi: "doi.org/10.5281/zenodo.19842066",
+    doiLink: "https://doi.org/10.5281/zenodo.19842066",
+    pdf: "../assets/pdf/Ilm-fan+2929 (2).pdf",
+    org: "Nizami Tashkent State Pedagogical University"
+  },
+  18: {
+    lang: 'en', langLabel: "English",
+    conference: "'YOSH OLIMLAR' Respublika Ilmiy-Amaliy Konferensiyasi · in-academy.uz",
+    title: "FORMATION OF INFRASTRUCTURE IN TECHNOLOGICAL EDUCATION THROUGH THE INTRODUCTION OF DIGITAL TECHNOLOGIES AND MODERN METHODS",
+    authors: "R.B.Daminova (Associate Professor), Amangeldiyeva Zulxumor (Group 301)",
+    abstract: "This article discusses the formation of educational infrastructure through the integration of digital technologies and modern teaching methods in technological education. It analyzes the effective use of information and communication technologies (ICT), interactive teaching approaches, project-based learning, and opportunities for fostering students' independent and creative thinking. The importance of creating a comprehensive digital learning environment and enhancing the overall quality of education is also emphasized.",
+    keywords: ["Technological education", "Digital technologies", "Innovation", "Educational infrastructure", "ICT", "Project-based learning", "Distance learning"],
+    doi: "doi.org/10.5281/zenodo.19842163",
+    doiLink: "https://doi.org/10.5281/zenodo.19842163",
+    pdf: "../assets/pdf/Yosh olimlar 3219.pdf",
+    org: "Nizami Tashkent State Pedagogical University"
+  },
+  19: {
+    lang: 'en', langLabel: "English",
+    conference: "'YOSH OLIMLAR' Respublika Ilmiy-Amaliy Konferensiyasi · in-academy.uz",
+    title: "THE RELATIONSHIP OF TECHNOLOGY EDUCATION METHODOLOGY WITH OTHER SUBJECTS",
+    authors: "R.B.Daminova (Associate Professor), Amangeldiyeva Zulxumor (Group 301)",
+    abstract: "This article discusses the interconnection between the methodology of technology education and other academic subjects, as well as its importance in the educational process. It analyzes how integration with subjects such as pedagogy, psychology, physics, and mathematics helps to develop students' knowledge and practical skills. The role of interdisciplinary connections in improving educational effectiveness is also highlighted.",
+    keywords: ["Technology education", "Methodology", "Interdisciplinary connection", "Pedagogy", "Psychology", "Integration", "Practical skills"],
+    doi: "doi.org/10.5281/zenodo.19841734",
+    doiLink: "https://doi.org/10.5281/zenodo.19841734",
+    pdf: "../assets/pdf/Yosh+olimlar+3218.pdf",
+    org: "Nizami Tashkent State Pedagogical University"
+  },
+  20: {
+    lang: 'en', langLabel: "English",
+    conference: "ZDAF Konferensiyasi",
+    title: "WAYS OF CHOOSING EDUCATIONAL METHODS",
+    authors: "R.B.Daminova (Associate Professor), Amangeldiyeva Zulxumor (Group 301)",
+    abstract: "This article explores theoretical and practical aspects of selecting teaching methods. It emphasizes the need to consider students' age, knowledge level, topic complexity, and lesson objectives. Modern pedagogical approaches, innovative and interactive methods, and interdisciplinary integration are discussed. The teacher's role and strategies for adapting methods to specific lessons are highlighted.",
+    keywords: ["Educational methods", "Method selection", "Pedagogical approach", "Interactive methods", "Innovative methods", "Learning effectiveness"],
+    doi: "doi.org/10.5281/zenodo.19842257",
+    doiLink: "https://doi.org/10.5281/zenodo.19842257",
+    pdf: "../assets/pdf/ZDAF 0819.pdf",
+    org: "Nizami Tashkent State Pedagogical University"
+  },
+  21: {
+    lang: 'en', langLabel: "English",
+    conference: "ZDIF Konferensiyasi",
+    title: "THE IMPACT OF ONLINE EDUCATION ON TRADITIONAL SCHOOLING",
+    authors: "R.B.Daminova (Associate Professor), Amangeldiyeva Zulxumor (Group 301)",
+    abstract: "This article analyzes the influence of online education on traditional schooling. It investigates both benefits and challenges of digital learning integration, examining effects on students' academic performance, motivation, and social development. The study also discusses strategies for effectively combining online and traditional learning to create a balanced educational approach. Real-life examples, statistical data, and case studies are included to provide a comprehensive understanding of this transformation.",
+    keywords: ["Online education", "Traditional schooling", "Digital learning tools", "Blended learning", "Student engagement", "Educational technology", "Learning outcomes"],
+    doi: "doi.org/10.5281/zenodo.19842305",
+    doiLink: "https://doi.org/10.5281/zenodo.19842305",
+    pdf: "../assets/pdf/ZDIF 0932.pdf",
+    org: "Nizami Tashkent State Pedagogical University"
+  },
+  22: {
+    lang: 'uz', langLabel: "O'zbek",
+    conference: "NizomiyMPU Conference 2026",
+    title: "SANOATDA ENERGIYA TEJAMKOR TEXNOLOGIYALARDAN FOYDALANISHNING AHAMIYATI",
+    authors: "Amangeldiyeva Zulxumor (301-guruh)",
+    abstract: "Bu maqolada sanoat sohasida energiya tejamkor texnologiyalardan foydalanishning ahamiyati va ularning zamonaviy ishlab chiqarish jarayonlaridagi o'rni muhokama qilinadi. Bugungi dunyoda energiya resurslaridan samarali foydalanish muhim masalalardan biri bo'lib, u iqtisodiy rivojlanishga va atrof-muhit barqarorligiga bevosita ta'sir ko'rsatadi. Sanoat tarmoqlari energiyaning eng katta iste'molchilari qatorida bo'lganligi sababli, energiya tejamkor texnologiyalarni joriy etish energiya sarfini kamaytirish, ishlab chiqarish xarajatlarini pasaytirish va umumiy samaradorlikni oshirish uchun muhim hisoblanadi.",
+    keywords: ["Energiya tejamkorligi", "Sanoat texnologiyalari", "Barqaror rivojlanish", "Avtomatlashtirish", "Aqlli texnologiyalar", "Qayta tiklanuvchi energiya"],
+    doi: "NizomiyMPU Conference 2026",
+    doiLink: null,
+    pdf: "../assets/pdf/94-98.pdf",
+    org: "Nizomiy nomidagi O'zMPU, Professional ta'lim va sa'nat fakulteti"
+  }
+};
+
+// ==================== RENDER ====================
+const params = new URLSearchParams(window.location.search);
+const articleId = parseInt(params.get('id')) || 1;
+const article = articles[articleId];
+
+if (article) {
+  // Page meta
+  document.getElementById('page-title').textContent = article.title.substring(0, 70) + '... — Zulxumor Amangeldiyeva';
+  document.getElementById('page-desc').content = article.abstract.substring(0, 160);
+  document.getElementById('breadcrumb-title').textContent = article.title.substring(0, 50) + '...';
+
+  // Tags
+  const langColor = article.lang === 'en' ? 'lang-en' : article.lang === 'ru' ? 'lang-ru' : 'lang-uz';
+  document.getElementById('article-tags-row').innerHTML = `
+    <span class="research-lang ${langColor}">${article.langLabel}</span>
+    <span style="font-size:var(--fs-xs);font-weight:600;color:var(--color-text-secondary);padding:3px 10px;background:var(--color-card-alt);border:1px solid var(--color-border);border-radius:var(--radius-full);">${article.conference}</span>
+  `;
+
+  // Title
+  document.getElementById('article-title').textContent = article.title;
+
+  // Meta bar
+  document.getElementById('article-meta-bar').innerHTML = `
+    <div class="article-meta-item">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+      ${article.authors}
+    </div>
+    <div class="article-meta-item">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/></svg>
+      ${article.org}
+    </div>
+  `;
+
+  // Abstract
+  document.getElementById('article-abstract').textContent = article.abstract;
+
+  // Keywords
+  document.getElementById('article-keywords-wrap').innerHTML = article.keywords.map(k => `<span class="keyword-tag">${k}</span>`).join('');
+
+  // PDF
+  document.getElementById('pdf-iframe').src = article.pdf;
+  document.getElementById('sidebar-download').href = article.pdf;
+
+  // DOI
+  if (article.doi) {
+    const doiCard = document.getElementById('doi-card');
+    doiCard.style.display = '';
+    document.getElementById('sidebar-doi').textContent = article.doi;
+    const doiLink = document.getElementById('doi-link');
+    if (article.doiLink) {
+      doiLink.href = article.doiLink;
+      doiLink.style.display = 'inline-flex';
+    } else {
+      doiLink.style.display = 'none';
+    }
+  }
+
+  // Related articles (3 random)
+  const relatedIds = Object.keys(articles).filter(id => parseInt(id) !== articleId).slice(0, 3);
+  document.getElementById('related-articles').innerHTML = relatedIds.map(id => {
+    const a = articles[id];
+    return `<a href="maqola.html?id=${id}" style="display:flex;flex-direction:column;gap:4px;padding:10px;background:var(--color-card-alt);border:1px solid var(--color-border);border-radius:var(--radius-md);text-decoration:none;transition:all var(--transition-fast);" onmouseover="this.style.borderColor='var(--color-primary)'" onmouseout="this.style.borderColor='var(--color-border)'" aria-label="${a.title.substring(0,60)}">
+      <span style="font-size:11px;font-weight:700;color:var(--color-primary-dark);text-transform:uppercase;letter-spacing:0.04em;">${a.lang.toUpperCase()}</span>
+      <span style="font-size:13px;font-weight:600;color:var(--color-text);line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">${a.title.substring(0,80)}${a.title.length > 80 ? '...' : ''}</span>
+    </a>`;
+  }).join('');
+
+} else {
+  document.getElementById('article-main').innerHTML = `
+    <div class="empty-state">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <h2>Maqola topilmadi</h2>
+      <p>Iltimos, <a href="maqolalar.html">barcha maqolalar</a> sahifasiga qayting.</p>
+    </div>`;
+}
+
+// ==================== HEADER ====================
+const hamburger = document.getElementById('hamburger');
+const mobileNav = document.getElementById('mobile-nav');
+hamburger.addEventListener('click', () => {
+  const open = mobileNav.classList.toggle('open');
+  hamburger.classList.toggle('open', open);
+  hamburger.setAttribute('aria-expanded', open);
+});
+
+// ==================== READING PROGRESS ====================
+window.addEventListener('scroll', () => {
+  const winHeight = document.documentElement.scrollHeight - window.innerHeight;
+  const progress = (window.scrollY / winHeight) * 100;
+  document.getElementById('progress-bar').style.width = progress + '%';
+}, { passive: true });
+</script>
+</body>
+</html>

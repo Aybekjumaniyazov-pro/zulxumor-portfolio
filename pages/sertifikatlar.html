@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diplom va sertifikatlar — Zulxumor Amangeldiyeva</title>
+  <meta name="description" content="Zulxumor Amangeldiyevaning milliy va xalqaro miqyosda qo'lga kiritgan diplom, sertifikat va mukofotlari." />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header solid" id="header" role="banner">
+  <div class="container">
+    <div class="header-inner">
+      <a href="../index.html" class="logo" aria-label="Bosh sahifaga qaytish">
+        <span class="logo-dot"></span>Zulxumor
+      </a>
+      <nav class="nav" role="navigation" aria-label="Asosiy navigatsiya">
+        <a href="../index.html" class="nav-link">Bosh sahifa</a>
+        <a href="../index.html#men-haqimda" class="nav-link">Men haqimda</a>
+        <a href="../index.html#talim" class="nav-link">Ta'lim</a>
+        <a href="maqolalar.html" class="nav-link">Ilmiy maqolalar</a>
+        <a href="sertifikatlar.html" class="nav-link active" aria-current="page">Sertifikatlar</a>
+        <a href="galereya.html" class="nav-link">Galereya</a>
+        <a href="../index.html#boglanish" class="nav-link nav-cta">Bog'lanish</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menyu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobile-nav" role="navigation" aria-label="Mobil navigatsiya">
+  <a href="../index.html" class="nav-link">Bosh sahifa</a>
+  <a href="maqolalar.html" class="nav-link">Ilmiy maqolalar</a>
+  <a href="sertifikatlar.html" class="nav-link active">Sertifikatlar</a>
+  <a href="galereya.html" class="nav-link">Galereya</a>
+  <a href="../index.html#boglanish" class="nav-link">Bog'lanish</a>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero" role="banner" aria-label="Sertifikatlar sahifasi">
+  <div class="container">
+    <a href="../index.html" class="back-btn" style="margin-bottom: var(--space-4); display: inline-flex;" aria-label="Bosh sahifaga qaytish">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+      Orqaga
+    </a>
+    <div class="section-tag" style="justify-content: center;">
+      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+      Diplom va sertifikatlar
+    </div>
+    <h1 class="page-hero-title">Yutuqlar</h1>
+    <p class="page-hero-subtitle">Milliy va xalqaro miqyosda qo'lga kiritilgan barcha diplom, sertifikat va mukofotlar</p>
+  </div>
+</div>
+
+<!-- MAIN -->
+<main class="section" style="padding-top: var(--space-5);" aria-label="Sertifikatlar">
+  <div class="container">
+
+    <!-- Filter -->
+    <div class="filter-row">
+      <div class="search-wrap">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="search" id="cert-search" class="search-input" placeholder="Sertifikat nomini qidirish..." aria-label="Sertifikatlarni qidirish" autocomplete="off" />
+      </div>
+      <div class="filter-buttons" role="group" aria-label="Kategoriya bo'yicha filter">
+        <button class="filter-btn active" data-cat="all" aria-pressed="true">Barchasi</button>
+        <button class="filter-btn" data-cat="international" aria-pressed="false">Xalqaro</button>
+        <button class="filter-btn" data-cat="national" aria-pressed="false">Milliy</button>
+        <button class="filter-btn" data-cat="university" aria-pressed="false">Universitetdan</button>
+        <button class="filter-btn" data-cat="copyright" aria-pressed="false">Mualliflik</button>
+      </div>
+    </div>
+
+    <p id="cert-count-text" style="margin-bottom: var(--space-4); font-size: var(--fs-sm); color: var(--color-text-secondary); font-weight: 600;" aria-live="polite">
+      Jami: <strong id="cert-count-num">40+</strong> ta sertifikat
+    </p>
+
+    <!-- Grid -->
+    <div class="cert-grid" id="cert-grid" role="list" aria-label="Barcha sertifikatlar">
+
+      <!-- International -->
+      <div class="cert-card reveal" role="listitem" data-cat="international" data-name="milliy kosmos kuni national space day" tabindex="0"
+           onclick="openModal('../assets/certificates/Certificate_for_Amangeldiyeva_Zulxumor_for_NATIONAL_SPACE_DAY_.pdf', 'National Space Day — Sertifikat')"
+           onkeypress="if(event.key==='Enter')openModal('../assets/certificates/Certificate_for_Amangeldiyeva_Zulxumor_for_NATIONAL_SPACE_DAY_.pdf','National Space Day — Sertifikat')"
+           aria-label="National Space Day sertifikati - ko'rish uchun bosing">
+        <div class="cert-image-wrap">
+          <div class="cert-pdf-thumb">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 L15 9 L22 9 L17 14 L19 21 L12 17 L5 21 L7 14 L2 9 L9 9 Z"/></svg>
+            <span>Sertifikat</span>
+          </div>
+          <div class="cert-overlay"><div class="cert-overlay-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 3 6 6m0 0-6 6m6-6H9a6 6 0 0 0 0 12h3"/></svg></div></div>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">National Space Day — Sertifikat</div>
+          <div class="cert-type">Xalqaro sertifikat</div>
+        </div>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-1" role="listitem" data-cat="international" data-name="online mathematics quiz sertifikat" tabindex="0"
+           onclick="openModal('../assets/certificates/Certificate_for_Amangeldiyeva_Zulxumor_for_Online_mathematics_quiz.pdf', 'Online Mathematics Quiz — Sertifikat')"
+           onkeypress="if(event.key==='Enter')openModal('../assets/certificates/Certificate_for_Amangeldiyeva_Zulxumor_for_Online_mathematics_quiz.pdf','Online Mathematics Quiz — Sertifikat')"
+           aria-label="Online Mathematics Quiz sertifikati - ko'rish uchun bosing">
+        <div class="cert-image-wrap">
+          <div class="cert-pdf-thumb" style="background: linear-gradient(135deg, rgba(103,195,199,0.1), rgba(103,195,199,0.03));">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary-dark)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            <span>Online Quiz</span>
+          </div>
+          <div class="cert-overlay"><div class="cert-overlay-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 3 6 6m0 0-6 6m6-6H9a6 6 0 0 0 0 12h3"/></svg></div></div>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">Online Mathematics Quiz — Sertifikat</div>
+          <div class="cert-type">Xalqaro onlayn musobaqa</div>
+        </div>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-2" role="listitem" data-cat="international" data-name="london konferensiya sertifikat" tabindex="0"
+           onclick="openModal('../assets/certificates/Amangeldiyeva Zulxumor London.pdf', 'London Konferensiyasi — Sertifikat')"
+           onkeypress="if(event.key==='Enter')openModal('../assets/certificates/Amangeldiyeva Zulxumor London.pdf','London Konferensiyasi — Sertifikat')"
+           aria-label="London konferensiyasi sertifikati - ko'rish uchun bosing">
+        <div class="cert-image-wrap">
+          <div class="cert-pdf-thumb">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+            <span>London Conference</span>
+          </div>
+          <div class="cert-overlay"><div class="cert-overlay-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 3 6 6m0 0-6 6m6-6H9a6 6 0 0 0 0 12h3"/></svg></div></div>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">London International Conference</div>
+          <div class="cert-type">Xalqaro konferensiya</div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="cert-card reveal" role="listitem" data-cat="copyright" data-name="mualliflik guvohnomasi" tabindex="0"
+           onclick="openModal('../assets/certificates/MUALLIFLIK GUVOHNOMASI.pdf', 'Mualliflik guvohnomasi')"
+           onkeypress="if(event.key==='Enter')openModal('../assets/certificates/MUALLIFLIK GUVOHNOMASI.pdf','Mualliflik guvohnomasi')"
+           aria-label="Mualliflik guvohnomasi - ko'rish uchun bosing">
+        <div class="cert-image-wrap">
+          <div class="cert-pdf-thumb" style="background: linear-gradient(135deg, rgba(246,168,177,0.15), rgba(246,168,177,0.03));">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#D4778A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span style="color:#D4778A;">Mualliflik hujjati</span>
+          </div>
+          <div class="cert-overlay"><div class="cert-overlay-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 3 6 6m0 0-6 6m6-6H9a6 6 0 0 0 0 12h3"/></svg></div></div>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">Mualliflik guvohnomasi</div>
+          <div class="cert-type">Intellektual mulk</div>
+        </div>
+      </div>
+
+      <!-- National -->
+      <div class="cert-card reveal reveal-delay-1" role="listitem" data-cat="national" data-name="respublika bellashuvi sertifikat rb" tabindex="0"
+           onclick="openModal('../assets/certificates/Amangeldiyeva Zulxumor RB.pdf', 'Respublika Bellashuvi — Sertifikat')"
+           onkeypress="if(event.key==='Enter')openModal('../assets/certificates/Amangeldiyeva Zulxumor RB.pdf','Respublika Bellashuvi — Sertifikat')"
+           aria-label="Respublika bellashuvi sertifikati - ko'rish uchun bosing">
+        <div class="cert-image-wrap">
+          <div class="cert-pdf-thumb">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            <span>Respublika</span>
+          </div>
+          <div class="cert-overlay"><div class="cert-overlay-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 3 6 6m0 0-6 6m6-6H9a6 6 0 0 0 0 12h3"/></svg></div></div>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">Respublika bellashuvi — Sertifikat</div>
+          <div class="cert-type">Milliy musobaqa</div>
+        </div>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-2" role="listitem" data-cat="national" data-name="certificate amangeldiyeva zulxumor 246534654" tabindex="0"
+           onclick="openModal('../assets/certificates/Amangeldiyeva Zulxumor246534654.pdf', 'Sertifikat')"
+           onkeypress="if(event.key==='Enter')openModal('../assets/certificates/Amangeldiyeva Zulxumor246534654.pdf','Sertifikat')"
+           aria-label="Sertifikat - ko'rish uchun bosing">
+        <div class="cert-image-wrap">
+          <div class="cert-pdf-thumb">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 12l2 2 4-4"/></svg>
+            <span>Sertifikat</span>
+          </div>
+          <div class="cert-overlay"><div class="cert-overlay-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 3 6 6m0 0-6 6m6-6H9a6 6 0 0 0 0 12h3"/></svg></div></div>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">Sertifikat — Amangeldiyeva Zulxumor</div>
+          <div class="cert-type">Faollik sertifikati</div>
+        </div>
+      </div>
+
+      <!-- University -->
+      <div class="cert-card reveal" role="listitem" data-cat="university" data-name="sertifikat 1 universitetdan" tabindex="0"
+           onclick="openModal('../assets/certificates/Sertifikat1.pdf', 'Sertifikat №1')"
+           onkeypress="if(event.key==='Enter')openModal('../assets/certificates/Sertifikat1.pdf','Sertifikat №1')"
+           aria-label="Sertifikat 1 - ko'rish uchun bosing">
+        <div class="cert-image-wrap">
+          <div class="cert-pdf-thumb" style="background: linear-gradient(135deg, rgba(199,227,222,0.3), rgba(103,195,199,0.05));">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary-dark)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            <span>Universitetdan</span>
+          </div>
+          <div class="cert-overlay"><div class="cert-overlay-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 3 6 6m0 0-6 6m6-6H9a6 6 0 0 0 0 12h3"/></svg></div></div>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">Sertifikat №1 — NizomiyMPU</div>
+          <div class="cert-type">Universitetdan sertifikat</div>
+        </div>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-1" role="listitem" data-cat="national" data-name="zulxumor sertifikat" tabindex="0"
+           onclick="openModal('../assets/certificates/Zulxumor.pdf', 'Sertifikat — Zulxumor')"
+           onkeypress="if(event.key==='Enter')openModal('../assets/certificates/Zulxumor.pdf','Sertifikat — Zulxumor')"
+           aria-label="Zulxumor sertifikati - ko'rish uchun bosing">
+        <div class="cert-image-wrap">
+          <div class="cert-pdf-thumb">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            <span>Sertifikat</span>
+          </div>
+          <div class="cert-overlay"><div class="cert-overlay-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 3 6 6m0 0-6 6m6-6H9a6 6 0 0 0 0 12h3"/></svg></div></div>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">Zulxumor — Sertifikat</div>
+          <div class="cert-type">Milliy sertifikat</div>
+        </div>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-2" role="listitem" data-cat="national" data-name="certificate pdf xalqaro" tabindex="0"
+           onclick="openModal('../assets/certificates/CERTIFICATE.pdf', 'CERTIFICATE')"
+           onkeypress="if(event.key==='Enter')openModal('../assets/certificates/CERTIFICATE.pdf','CERTIFICATE')"
+           aria-label="Certificate - ko'rish uchun bosing">
+        <div class="cert-image-wrap">
+          <div class="cert-pdf-thumb" style="background: linear-gradient(135deg, rgba(251,189,131,0.15), rgba(251,189,131,0.03));">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C27A2E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <span style="color:#C27A2E;">CERTIFICATE</span>
+          </div>
+          <div class="cert-overlay"><div class="cert-overlay-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 3 6 6m0 0-6 6m6-6H9a6 6 0 0 0 0 12h3"/></svg></div></div>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">CERTIFICATE — Sertifikat</div>
+          <div class="cert-type">Xalqaro sertifikat</div>
+        </div>
+      </div>
+
+      <div class="cert-card reveal" role="listitem" data-cat="national" data-name="diploma 2 diplom" tabindex="0"
+           onclick="openModal('../assets/certificates/diplom 2.pdf', 'Diplom №2')"
+           onkeypress="if(event.key==='Enter')openModal('../assets/certificates/diplom 2.pdf','Diplom №2')"
+           aria-label="Diplom - ko'rish uchun bosing">
+        <div class="cert-image-wrap">
+          <div class="cert-pdf-thumb" style="background: linear-gradient(135deg, rgba(199,227,222,0.3), rgba(103,195,199,0.05));">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary-dark)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            <span>Diplom</span>
+          </div>
+          <div class="cert-overlay"><div class="cert-overlay-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 3 6 6m0 0-6 6m6-6H9a6 6 0 0 0 0 12h3"/></svg></div></div>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">Diplom №2</div>
+          <div class="cert-type">Diplom</div>
+        </div>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-1" role="listitem" data-cat="national" data-name="sertifikat 2 faollik" tabindex="0"
+           onclick="openModal('../assets/certificates/sertifikat 2.pdf', 'Sertifikat №2')"
+           onkeypress="if(event.key==='Enter')openModal('../assets/certificates/sertifikat 2.pdf','Sertifikat №2')"
+           aria-label="Sertifikat 2 - ko'rish uchun bosing">
+        <div class="cert-image-wrap">
+          <div class="cert-pdf-thumb">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 12l2 2 4-4"/></svg>
+            <span>Sertifikat</span>
+          </div>
+          <div class="cert-overlay"><div class="cert-overlay-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 3 6 6m0 0-6 6m6-6H9a6 6 0 0 0 0 12h3"/></svg></div></div>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">Sertifikat №2</div>
+          <div class="cert-type">Faollik sertifikati</div>
+        </div>
+      </div>
+
+      <!-- Image certificates (JPG/PNG) -->
+      <div class="cert-card reveal reveal-delay-2" role="listitem" data-cat="national" data-name="amangeldiyeva zulxumor takrar sertifikat" tabindex="0"
+           onclick="openImageModal('../assets/certificates/Amangeldiyeva Zulxumor_takrar.png', 'Sertifikat')"
+           onkeypress="if(event.key==='Enter')openImageModal('../assets/certificates/Amangeldiyeva Zulxumor_takrar.png','Sertifikat')"
+           aria-label="Sertifikat - ko'rish uchun bosing">
+        <div class="cert-image-wrap">
+          <img src="../assets/certificates/Amangeldiyeva Zulxumor_takrar.png" alt="Amangeldiyeva Zulxumor sertifikati" loading="lazy" onerror="this.parentElement.innerHTML='<div class=cert-pdf-thumb><svg xmlns=http://www.w3.org/2000/svg width=48 height=48 viewBox=&quot;0 0 24 24&quot; fill=none stroke=currentColor stroke-width=1.5 stroke-linecap=round stroke-linejoin=round><path d=&quot;M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z&quot;/></svg><span>Sertifikat</span></div>'" />
+          <div class="cert-overlay"><div class="cert-overlay-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 3 6 6m0 0-6 6m6-6H9a6 6 0 0 0 0 12h3"/></svg></div></div>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">Sertifikat — Rasm</div>
+          <div class="cert-type">Milliy sertifikat</div>
+        </div>
+      </div>
+
+      <!-- Multiple additional PDF certs from photos (IMG_*) -->
+      <div class="cert-card reveal" role="listitem" data-cat="university" data-name="shaxrizoda ashirmatova sertifikat SI2604" tabindex="0"
+           onclick="openModal('../assets/certificates/Amangeldiyeva Zulxumor (SI2604) 1.pdf', 'SI2604 — Sertifikat')"
+           onkeypress="if(event.key==='Enter')openModal('../assets/certificates/Amangeldiyeva Zulxumor (SI2604) 1.pdf','SI2604 — Sertifikat')"
+           aria-label="SI2604 sertifikati - ko'rish uchun bosing">
+        <div class="cert-image-wrap">
+          <div class="cert-pdf-thumb" style="background: linear-gradient(135deg, rgba(103,195,199,0.1), rgba(103,195,199,0.02));">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary-dark)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            <span>SI2604</span>
+          </div>
+          <div class="cert-overlay"><div class="cert-overlay-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 3 6 6m0 0-6 6m6-6H9a6 6 0 0 0 0 12h3"/></svg></div></div>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">SI2604 — Sertifikat (1)</div>
+          <div class="cert-type">Universitetdan</div>
+        </div>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-1" role="listitem" data-cat="university" data-name="certificate 436ab98e sertifikat" tabindex="0"
+           onclick="openModal('../assets/certificates/certificate_436ab98e-0abd-429f-b9db-bd3d5b1b9d24.pdf', 'Sertifikat')"
+           onkeypress="if(event.key==='Enter')openModal('../assets/certificates/certificate_436ab98e-0abd-429f-b9db-bd3d5b1b9d24.pdf','Sertifikat')"
+           aria-label="Sertifikat - ko'rish uchun bosing">
+        <div class="cert-image-wrap">
+          <div class="cert-pdf-thumb">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span>Sertifikat</span>
+          </div>
+          <div class="cert-overlay"><div class="cert-overlay-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 3 6 6m0 0-6 6m6-6H9a6 6 0 0 0 0 12h3"/></svg></div></div>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">Raqamli sertifikat</div>
+          <div class="cert-type">Elektron sertifikat</div>
+        </div>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-2" role="listitem" data-cat="national" data-name="amangeldiyeva zulxumor abduali qizi qayta tiklanuvchi" tabindex="0"
+           onclick="openModal('../assets/certificates/AMANGELDIYEVA ZULXUMOR ABDUALI QIZI(Qayta tiklanuvchi) 1.pdf', 'Sertifikat — Qayta tiklanuvchi')"
+           onkeypress="if(event.key==='Enter')openModal('../assets/certificates/AMANGELDIYEVA ZULXUMOR ABDUALI QIZI(Qayta tiklanuvchi) 1.pdf','Sertifikat — Qayta tiklanuvchi')"
+           aria-label="Qayta tiklanuvchi sertifikati - ko'rish uchun bosing">
+        <div class="cert-image-wrap">
+          <div class="cert-pdf-thumb" style="background: linear-gradient(135deg, rgba(251,189,131,0.15), rgba(251,189,131,0.03));">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C27A2E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+            <span style="color:#C27A2E;">Qayta tiklanuvchi</span>
+          </div>
+          <div class="cert-overlay"><div class="cert-overlay-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 3 6 6m0 0-6 6m6-6H9a6 6 0 0 0 0 12h3"/></svg></div></div>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">Qayta tiklanuvchi energiya — Sertifikat</div>
+          <div class="cert-type">Ilmiy sertifikat</div>
+        </div>
+      </div>
+
+      <!-- Shala certs -->
+      <div class="cert-card reveal" role="listitem" data-cat="national" data-name="shala sertifikat amangeldiyeva" tabindex="0"
+           onclick="openModal('../assets/certificates/Amangeldiyeva Zulxumor Shala 1.pdf', 'Shala — Sertifikat')"
+           onkeypress="if(event.key==='Enter')openModal('../assets/certificates/Amangeldiyeva Zulxumor Shala 1.pdf','Shala — Sertifikat')"
+           aria-label="Shala sertifikati - ko'rish uchun bosing">
+        <div class="cert-image-wrap">
+          <div class="cert-pdf-thumb">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 12l2 2 4-4"/></svg>
+            <span>Sertifikat</span>
+          </div>
+          <div class="cert-overlay"><div class="cert-overlay-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 3 6 6m0 0-6 6m6-6H9a6 6 0 0 0 0 12h3"/></svg></div></div>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">Shala Sertifikati (1)</div>
+          <div class="cert-type">Milliy sertifikat</div>
+        </div>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-1" role="listitem" data-cat="national" data-name="amangeldiyeva zulxumor 2 sertifikat" tabindex="0"
+           onclick="openModal('../assets/certificates/Amangeldiyeva Zulxumor (2).pdf', 'Sertifikat (2)')"
+           onkeypress="if(event.key==='Enter')openModal('../assets/certificates/Amangeldiyeva Zulxumor (2).pdf','Sertifikat (2)')"
+           aria-label="Sertifikat 2 - ko'rish uchun bosing">
+        <div class="cert-image-wrap">
+          <div class="cert-pdf-thumb" style="background: linear-gradient(135deg, rgba(199,227,222,0.3), rgba(103,195,199,0.05));">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary-dark)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            <span>Sertifikat</span>
+          </div>
+          <div class="cert-overlay"><div class="cert-overlay-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 3 6 6m0 0-6 6m6-6H9a6 6 0 0 0 0 12h3"/></svg></div></div>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">Amangeldiyeva Zulxumor (2)</div>
+          <div class="cert-type">Sertifikat</div>
+        </div>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-2" role="listitem" data-cat="national" data-name="pages from amangeldiyeva zulxumor" tabindex="0"
+           onclick="openModal('../assets/certificates/Pages from Amangeldiyeva Zulxumor.pdf', 'Sertifikat sahifalari')"
+           onkeypress="if(event.key==='Enter')openModal('../assets/certificates/Pages from Amangeldiyeva Zulxumor.pdf','Sertifikat sahifalari')"
+           aria-label="Sertifikat sahifalari - ko'rish uchun bosing">
+        <div class="cert-image-wrap">
+          <div class="cert-pdf-thumb">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            <span>Sertifikat</span>
+          </div>
+          <div class="cert-overlay"><div class="cert-overlay-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 3 6 6m0 0-6 6m6-6H9a6 6 0 0 0 0 12h3"/></svg></div></div>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">Sertifikat sahifalari</div>
+          <div class="cert-type">Hujjat</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- No results -->
+    <div id="no-results" class="empty-state hidden" aria-live="polite" role="status">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <h3 style="font-size: var(--fs-h4); color: var(--color-text); margin-bottom: 8px;">Natija topilmadi</h3>
+      <p>Boshqa kalit so'z bilan qidirib ko'ring</p>
+    </div>
+  </div>
+</main>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="modal-cert-title" onclick="closeModal(event)">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2 class="modal-title" id="modal-cert-title">Sertifikat</h2>
+      <button class="modal-close" onclick="closeModal()" aria-label="Yopish">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="modal-body" id="modal-body">
+      <!-- Content injected by JS -->
+    </div>
+    <div class="modal-nav">
+      <a id="modal-download" href="" target="_blank" rel="noopener" class="btn btn-primary" style="font-size:14px;padding:10px 20px;" aria-label="Ko'rish va yuklab olish">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Ko'rish / Yuklab olish
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="footer-brand"><span class="logo-dot"></span>Zulxumor Amangeldiyeva</div><p class="footer-desc">Nizomiy nomidagi O'zMPU · 3-kurs talabasi</p></div>
+      <div><div class="footer-heading">Navigatsiya</div><nav class="footer-links" role="navigation"><a href="../index.html" class="footer-link">Bosh sahifa</a><a href="maqolalar.html" class="footer-link">Ilmiy maqolalar</a><a href="sertifikatlar.html" class="footer-link">Sertifikatlar</a><a href="galereya.html" class="footer-link">Galereya</a></nav></div>
+      <div><div class="footer-heading">Aloqa</div><div class="footer-links"><a href="mailto:amangeldiyevazuliy@gmail.com" class="footer-link">Email</a><a href="https://t.me/amangeldiyeva_zulxumor" target="_blank" rel="noopener noreferrer" class="footer-link">Telegram</a></div></div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2026 Zulxumor Amangeldiyeva</span>
+      <button class="footer-back-top" aria-label="Tepaga qaytish" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+        Tepaga
+      </button>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Header
+  const header = document.getElementById('header');
+  const hamburger = document.getElementById('hamburger');
+  const mobileNav = document.getElementById('mobile-nav');
+  hamburger.addEventListener('click', () => {
+    const open = mobileNav.classList.toggle('open');
+    hamburger.classList.toggle('open', open);
+    hamburger.setAttribute('aria-expanded', open);
+  });
+
+  // Reveal
+  const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); revealObserver.unobserve(e.target); } });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+  // Search & Filter
+  const certSearch = document.getElementById('cert-search');
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const cards = document.querySelectorAll('#cert-grid .cert-card');
+  const noResults = document.getElementById('no-results');
+  const countNum = document.getElementById('cert-count-num');
+
+  let currentCat = 'all', currentSearch = '';
+
+  function filterCerts() {
+    let visible = 0;
+    cards.forEach(card => {
+      const cat = card.dataset.cat;
+      const name = (card.dataset.name || '') + ' ' + (card.querySelector('.cert-name')?.textContent || '');
+      const matchCat = currentCat === 'all' || cat === currentCat;
+      const matchSearch = !currentSearch || name.toLowerCase().includes(currentSearch.toLowerCase());
+      if (matchCat && matchSearch) { card.style.display = ''; visible++; }
+      else { card.style.display = 'none'; }
+    });
+    countNum.textContent = visible;
+    noResults.classList.toggle('hidden', visible > 0);
+  }
+
+  certSearch.addEventListener('input', e => { currentSearch = e.target.value; filterCerts(); });
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed','false'); });
+      btn.classList.add('active'); btn.setAttribute('aria-pressed','true');
+      currentCat = btn.dataset.cat; filterCerts();
+    });
+  });
+
+  // Modal — PDF
+  function openModal(src, title) {
+    const modal = document.getElementById('cert-modal');
+    const body = document.getElementById('modal-body');
+    const download = document.getElementById('modal-download');
+    const titleEl = document.getElementById('modal-cert-title');
+    titleEl.textContent = title || 'Sertifikat';
+    download.href = src;
+    body.innerHTML = `<iframe src="${src}" width="100%" height="560" style="border:none;border-radius:12px;" title="${title}" aria-label="PDF sertifikat"></iframe>`;
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    setTimeout(() => modal.querySelector('.modal-close').focus(), 100);
+  }
+
+  // Modal — Image
+  function openImageModal(src, title) {
+    const modal = document.getElementById('cert-modal');
+    const body = document.getElementById('modal-body');
+    const download = document.getElementById('modal-download');
+    const titleEl = document.getElementById('modal-cert-title');
+    titleEl.textContent = title || 'Sertifikat';
+    download.href = src;
+    body.innerHTML = `<img src="${src}" alt="${title}" style="max-width:100%;border-radius:12px;box-shadow:var(--shadow-md);" />`;
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    setTimeout(() => modal.querySelector('.modal-close').focus(), 100);
+  }
+
+  function closeModal(event) {
+    if (event && event.target !== document.getElementById('cert-modal')) return;
+    const modal = document.getElementById('cert-modal');
+    modal.classList.remove('open');
+    document.body.style.overflow = '';
+    document.getElementById('modal-body').innerHTML = '';
+  }
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      const modal = document.getElementById('cert-modal');
+      if (modal.classList.contains('open')) { modal.classList.remove('open'); document.body.style.overflow = ''; document.getElementById('modal-body').innerHTML = ''; }
+    }
+  });
+</script>
+</body>
+</html>

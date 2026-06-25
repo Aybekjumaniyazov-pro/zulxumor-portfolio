@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ilmiy maqolalar — Zulxumor Amangeldiyeva</title>
+  <meta name="description" content="Zulxumor Amangeldiyevaning xalqaro va respublika miqyosidagi ilmiy maqolalari, tadqiqot ishlari va konferensiya materiallari." />
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .lang-filter { display: flex; flex-wrap: wrap; gap: 8px; }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header transparent" id="header" role="banner">
+  <div class="container">
+    <div class="header-inner">
+      <a href="../index.html" class="logo" aria-label="Bosh sahifaga qaytish">
+        <span class="logo-dot"></span>
+        Zulxumor
+      </a>
+      <nav class="nav" role="navigation" aria-label="Asosiy navigatsiya">
+        <a href="../index.html" class="nav-link">Bosh sahifa</a>
+        <a href="../index.html#men-haqimda" class="nav-link">Men haqimda</a>
+        <a href="../index.html#talim" class="nav-link">Ta'lim</a>
+        <a href="maqolalar.html" class="nav-link active" aria-current="page">Ilmiy maqolalar</a>
+        <a href="sertifikatlar.html" class="nav-link">Sertifikatlar</a>
+        <a href="galereya.html" class="nav-link">Galereya</a>
+        <a href="../index.html#boglanish" class="nav-link nav-cta">Bog'lanish</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menyu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobile-nav" role="navigation" aria-label="Mobil navigatsiya">
+  <a href="../index.html" class="nav-link">Bosh sahifa</a>
+  <a href="../index.html#men-haqimda" class="nav-link">Men haqimda</a>
+  <a href="../index.html#talim" class="nav-link">Ta'lim</a>
+  <a href="maqolalar.html" class="nav-link active">Ilmiy maqolalar</a>
+  <a href="sertifikatlar.html" class="nav-link">Sertifikatlar</a>
+  <a href="galereya.html" class="nav-link">Galereya</a>
+  <a href="../index.html#boglanish" class="nav-link">Bog'lanish</a>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero" role="banner" aria-label="Ilmiy maqolalar sahifasi">
+  <div class="container">
+    <a href="../index.html" class="back-btn" style="margin-bottom: var(--space-4); display: inline-flex;" aria-label="Bosh sahifaga qaytish">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+      Orqaga
+    </a>
+    <div class="section-tag" style="justify-content: center;">
+      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+      Ilmiy maqolalar
+    </div>
+    <h1 class="page-hero-title">Tadqiqot ishlari</h1>
+    <p class="page-hero-subtitle">Xalqaro va respublika konferensiyalari hamda ilmiy jurnallarda e'lon qilingan barcha maqolalar</p>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<main class="section" style="padding-top: var(--space-5);" aria-label="Maqolalar ro'yxati">
+  <div class="container">
+
+    <!-- Filter Row -->
+    <div class="filter-row">
+      <div class="search-wrap">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="search" id="search-input" class="search-input" placeholder="Maqola nomi yoki kalit so'z..." aria-label="Maqolalarni qidirish" autocomplete="off" />
+      </div>
+      <div class="lang-filter" role="group" aria-label="Til bo'yicha filter">
+        <button class="filter-btn active" data-filter="all" id="filter-all" aria-pressed="true">Barchasi</button>
+        <button class="filter-btn" data-filter="uz" id="filter-uz" aria-pressed="false">O'zbek</button>
+        <button class="filter-btn" data-filter="en" id="filter-en" aria-pressed="false">English</button>
+        <button class="filter-btn" data-filter="ru" id="filter-ru" aria-pressed="false">Русский</button>
+      </div>
+    </div>
+
+    <!-- Results count -->
+    <p id="results-count" style="margin-bottom: var(--space-4); font-size: var(--fs-sm); color: var(--color-text-secondary); font-weight: 600;" aria-live="polite">
+      Jami: <strong id="count-num">22</strong> ta maqola
+    </p>
+
+    <!-- Research Grid -->
+    <div class="research-grid" id="research-grid" role="list" aria-label="Barcha ilmiy maqolalar">
+
+      <!-- 1 -->
+      <article class="research-card reveal" role="listitem" data-lang="uz" data-title="texnik mexanika zamonaviy axborot texnologiyalari">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-uz">O'zbek</span>
+          <span class="research-conference">NEW RENAISSANCE · Vol 3, Issue 5 · 2026</span>
+        </div>
+        <h2 class="research-title">TEXNIK MEXANIKA FANINI O'QITISH JARAYONIDA ZAMONAVIY AXBOROT TEXNOLOGIYALARIDAN FOYDALANISHNING O'RNI VA AHAMIYATI</h2>
+        <p class="research-abstract">Ushbu ishda texnik mexanika fanini o'qitishda zamonaviy axborot texnologiyalaridan foydalanishning ahamiyati yoritilgan. Tadqiqotda raqamli ta'lim vositalari, interaktiv dasturlar, 3D modellashtirish, virtual laboratoriyalar va simulyatsiya tizimlarining o'quv jarayoniga ta'siri tahlil qilingan.</p>
+        <div class="research-keywords" role="list" aria-label="Kalit so'zlar">
+          <span class="keyword-tag" role="listitem">Texnik mexanika</span>
+          <span class="keyword-tag" role="listitem">Axborot texnologiyalari</span>
+          <span class="keyword-tag" role="listitem">Virtual laboratoriya</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi" title="doi.org/10.5281/zenodo.20157369">doi.org/10.5281/zenodo.20157369</span>
+          <a href="maqola.html?id=1" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            To'liq ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 2 -->
+      <article class="research-card reveal reveal-delay-1" role="listitem" data-lang="uz" data-title="qayta tiklanuvchi energiya manbalari quyosh shamol">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-uz">O'zbek</span>
+          <span class="research-conference">TADQIQOTLAR Journal · ISSN:3030-3613</span>
+        </div>
+        <h2 class="research-title">QAYTA TIKLANUVCHI ENERGIYA MANBALARI</h2>
+        <p class="research-abstract">Mazkur maqola qayta tiklanuvchi energiya manbalari — quyosh va shamol energiyasining mohiyati hamda ularning bugungi kundagi dolzarbligini yoritishga bag'ishlangan. Muqobil energiya manbalarining tabiiy resurslarni tejashdagi o'rni, atrof-muhitni muhofaza qilishdagi ahamiyati tahlil qilinadi.</p>
+        <div class="research-keywords" role="list" aria-label="Kalit so'zlar">
+          <span class="keyword-tag" role="listitem">Muqobil energiya</span>
+          <span class="keyword-tag" role="listitem">Quyosh energiyasi</span>
+          <span class="keyword-tag" role="listitem">Shamol energiyasi</span>
+          <span class="keyword-tag" role="listitem">Yashil texnologiyalar</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi">ISSN:3030-3613</span>
+          <a href="maqola.html?id=2" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            To'liq ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="research-card reveal reveal-delay-2" role="listitem" data-lang="uz" data-title="sun'iy intellekt texnika muhandislik">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-uz">O'zbek</span>
+          <span class="research-conference">TADQIQOTLAR Journal</span>
+        </div>
+        <h2 class="research-title">SUN'IY INTELLEKTNING TEXNIKA VA MUHANDISLIK SOHASIDA QO'LLANILISHI</h2>
+        <p class="research-abstract">Mazkur maqolada sun'iy intellekt texnologiyalarining texnika va muhandislik sohasida qo'llanilish yo'nalishlari va ularning amaliy ahamiyati yoritilgan. Sun'iy intellekt asosidagi tizimlar ishlab chiqarish jarayonlarini avtomatlashtirish, muhandislik loyihalarini optimallashtirish hamda murakkab texnik masalalarni tez va aniq hal etishda muhim vosita hisoblanadi.</p>
+        <div class="research-keywords" role="list" aria-label="Kalit so'zlar">
+          <span class="keyword-tag" role="listitem">Sun'iy intellekt</span>
+          <span class="keyword-tag" role="listitem">Robototexnika</span>
+          <span class="keyword-tag" role="listitem">Avtomatlashtirish</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi">TADQIQOTLAR Journal</span>
+          <a href="maqola.html?id=3" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            To'liq ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 4 -->
+      <article class="research-card reveal" role="listitem" data-lang="uz" data-title="o'qituvchi o'quvchi munosabatlari psixologik">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-uz">O'zbek</span>
+          <span class="research-conference">ILM-FAN XABARNOMASI · Vol 13, Issue 2 · 2026</span>
+        </div>
+        <h2 class="research-title">O'QITUVCHI VA O'QUVCHI MUNOSABATLARINING PSIXOLOGIK JIHATLARI</h2>
+        <p class="research-abstract">Mazkur tezisda o'qituvchi va o'quvchi o'rtasidagi munosabatlarning psixologik asoslari o'rganiladi. Ta'lim jarayonida shakllanadigan o'zaro aloqa, muloqot madaniyati hamda emotsional-psixologik muhitning o'quvchi shaxsiga ta'siri tahlil qilinadi.</p>
+        <div class="research-keywords" role="list" aria-label="Kalit so'zlar">
+          <span class="keyword-tag" role="listitem">Psixologiya</span>
+          <span class="keyword-tag" role="listitem">Pedagogika</span>
+          <span class="keyword-tag" role="listitem">Motivatsiya</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi">doi.org/10.5281/zenodo.20255882</span>
+          <a href="maqola.html?id=4" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            To'liq ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 5 -->
+      <article class="research-card reveal reveal-delay-1" role="listitem" data-lang="uz" data-title="C++ mantiqiy operatorlar dasturlash">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-uz">O'zbek</span>
+          <span class="research-conference">TA'LIM, TARBIYA VA INNOVATSIYALAR · Vol 2, No 9</span>
+        </div>
+        <h2 class="research-title">C++ TILIDA MANTIQIY OPERATORLAR VA ULARNING QO'LLANILISHI</h2>
+        <p class="research-abstract">Ushbu maqolada C++ dasturlash tilidagi mantiqiy operatorlar (&&, ||, !), ularning ishlash prinsiplari, qo'llanilishi hamda dasturlashdagi ahamiyati batafsil yoritilgan. Mantiqiy operatorlar yordamida bir nechta shartlarni birlashtirish va qisqa baholash xususiyatidan foydalanish usullari ko'rsatib berilgan.</p>
+        <div class="research-keywords" role="list" aria-label="Kalit so'zlar">
+          <span class="keyword-tag" role="listitem">C++</span>
+          <span class="keyword-tag" role="listitem">Mantiqiy operatorlar</span>
+          <span class="keyword-tag" role="listitem">Dasturlash</span>
+          <span class="keyword-tag" role="listitem">Algoritm</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi">TA'LIM, TARBIYA VA INNOVATSIYALAR</span>
+          <a href="maqola.html?id=5" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            To'liq ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 6 -->
+      <article class="research-card reveal reveal-delay-2" role="listitem" data-lang="en" data-title="aral sea socio-economic environmental disaster">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-en">English</span>
+          <span class="research-conference">Ethiopian Intl. Journal · pISSN:2349-5707 · 2026</span>
+        </div>
+        <h2 class="research-title">THE SOCIO-ECONOMIC AND ENVIRONMENTAL CONSEQUENCES OF THE ARAL SEA DISASTER: CHALLENGES AND SOLUTIONS</h2>
+        <p class="research-abstract">This article provides a comprehensive analysis of the socio-economic and environmental consequences of the Aral Sea disaster. The study examines the degradation of the natural environment resulting from the reduction of water levels, desertification processes, and the extent of atmospheric and soil pollution.</p>
+        <div class="research-keywords" role="list" aria-label="Keywords">
+          <span class="keyword-tag" role="listitem">Aral Sea</span>
+          <span class="keyword-tag" role="listitem">Environmental crisis</span>
+          <span class="keyword-tag" role="listitem">Sustainable development</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi">pISSN:2349-5707 · eISSN:2349-5715</span>
+          <a href="maqola.html?id=6" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            Ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 7 -->
+      <article class="research-card reveal" role="listitem" data-lang="en" data-title="pedagogical technologies vocational education">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-en">English</span>
+          <span class="research-conference">London Intl. Conference · November 2025</span>
+        </div>
+        <h2 class="research-title">PEDAGOGICAL TECHNOLOGIES IN VOCATIONAL EDUCATION AND THEIR APPLICATION</h2>
+        <p class="research-abstract">This article analyzes modern types of pedagogical technologies in the field of professional education, their application, and effectiveness in the educational process. Pedagogical technologies play a significant role in enhancing students' knowledge, skills, and competencies.</p>
+        <div class="research-keywords" role="list" aria-label="Keywords">
+          <span class="keyword-tag" role="listitem">Professional education</span>
+          <span class="keyword-tag" role="listitem">Pedagogical technologies</span>
+          <span class="keyword-tag" role="listitem">Learning process</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi">World Science Publishing, London</span>
+          <a href="maqola.html?id=7" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            Ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 8 -->
+      <article class="research-card reveal reveal-delay-1" role="listitem" data-lang="uz" data-title="energetika ekologik texnologiyalar">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-uz">O'zbek</span>
+          <span class="research-conference">TANQIDIY NAZAR, TAHLILIY TAFAKKUR</span>
+        </div>
+        <h2 class="research-title">ENERGETIKA VA EKOLOGIK TEXNOLOGIYALAR</h2>
+        <p class="research-abstract">Ushbu ishda zamonaviy energiya tizimlarining rivojlanish jarayoni va ularning ekologik muhitga ta'siri tahlil qilingan. An'anaviy energiya manbalaridan foydalanish natijasida yuzaga keladigan ekologik muammolar hamda qayta tiklanuvchi energiya manbalarining afzalliklari yoritilgan.</p>
+        <div class="research-keywords" role="list" aria-label="Kalit so'zlar">
+          <span class="keyword-tag" role="listitem">Energetika</span>
+          <span class="keyword-tag" role="listitem">Ekologik texnologiyalar</span>
+          <span class="keyword-tag" role="listitem">Barqaror rivojlanish</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi">TANQIDIY NAZAR Journal</span>
+          <a href="maqola.html?id=8" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            To'liq ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 9 -->
+      <article class="research-card reveal reveal-delay-2" role="listitem" data-lang="en" data-title="energy efficient technologies industry">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-en">English</span>
+          <span class="research-conference">NizomiyMPU · May 2026</span>
+        </div>
+        <h2 class="research-title">ENERGY-EFFICIENT TECHNOLOGIES AND THEIR ROLE IN INDUSTRY</h2>
+        <p class="research-abstract">This study focuses on energy-efficient technologies and their significance in the industrial sector. It examines how modern industries are adopting innovative solutions to reduce energy consumption, improve production efficiency, and decrease operational costs.</p>
+        <div class="research-keywords" role="list" aria-label="Keywords">
+          <span class="keyword-tag" role="listitem">Energy efficiency</span>
+          <span class="keyword-tag" role="listitem">Industrial technology</span>
+          <span class="keyword-tag" role="listitem">Sustainable development</span>
+          <span class="keyword-tag" role="listitem">IoT</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi">NizomiyMPU Conference 2026</span>
+          <a href="maqola.html?id=9" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            Ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 10 -->
+      <article class="research-card reveal" role="listitem" data-lang="en" data-title="technical maintenance machines mechanisms">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-en">English</span>
+          <span class="research-conference">IMJRD · eISSN2394-6334 · 2026</span>
+        </div>
+        <h2 class="research-title">TECHNICAL MAINTENANCE SYSTEM OF MACHINES AND MECHANISMS</h2>
+        <p class="research-abstract">This article examines the principles and significance of the technical maintenance system applied to machines and mechanisms in industrial production. The main purpose of the study is to describe how properly organized maintenance activities contribute to improving equipment performance, reducing breakdowns, and ensuring continuous operation.</p>
+        <div class="research-keywords" role="list" aria-label="Keywords">
+          <span class="keyword-tag" role="listitem">Maintenance system</span>
+          <span class="keyword-tag" role="listitem">Reliability</span>
+          <span class="keyword-tag" role="listitem">Preventive maintenance</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi">eISSN2394-6334 · Vol 13, Issue 05</span>
+          <a href="maqola.html?id=10" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            Ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 11 -->
+      <article class="research-card reveal reveal-delay-1" role="listitem" data-lang="uz" data-title="sanoat robotlari avtomatlashtirish zamonaviy">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-uz">O'zbek</span>
+          <span class="research-conference">Vol 2 No 7 · May 2026</span>
+        </div>
+        <h2 class="research-title">SANOAT ROBOTLARI ASOSIDA ISHLAB CHIQARISHNI AVTOMATLASHTIRISHNING ZAMONAVIY YONDASHUVLARI</h2>
+        <p class="research-abstract">Ushbu maqolada sanoat robotlari asosida ishlab chiqarishni avtomatlashtirishning zamonaviy yondashuvlari tahlil qilingan. Unda sanoat robotlarining tuzilishi, ishlash prinsiplari hamda ishlab chiqarish jarayonlaridagi o'rni yoritib berilgan.</p>
+        <div class="research-keywords" role="list" aria-label="Kalit so'zlar">
+          <span class="keyword-tag" role="listitem">Sanoat robotlari</span>
+          <span class="keyword-tag" role="listitem">Avtomatlashtirish</span>
+          <span class="keyword-tag" role="listitem">Sun'iy intellekt</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi">Vol 2 No 7 · 2026</span>
+          <a href="maqola.html?id=11" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            To'liq ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 12 -->
+      <article class="research-card reveal reveal-delay-2" role="listitem" data-lang="uz" data-title="nanotexnologiya kundalik hayot tibbiyot">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-uz">O'zbek</span>
+          <span class="research-conference">MODERN SCIENCE AND RESEARCH · Vol 4/Issue 11 · 2025</span>
+        </div>
+        <h2 class="research-title">NONOTEXNOLOGIYANING KUNDALIK HAYOTDAGI QO'LLANILISHI</h2>
+        <p class="research-abstract">Nanotexnologiyaning kundalik hayotdagi qo'llanilishi inson faoliyatining turli sohalarida muhim ahamiyat kasb etmoqda. Ushbu texnologiya yordamida mustahkam, yengil va uzoq muddatli materiallar yaratilmoqda. Tibbiyot sohasida nanotexnologiya dorilarni aniq joyga yetkazish, kasalliklarni erta aniqlash va davolash samaradorligini oshirishda qo'llaniladi.</p>
+        <div class="research-keywords" role="list" aria-label="Kalit so'zlar">
+          <span class="keyword-tag" role="listitem">Nanotexnologiya</span>
+          <span class="keyword-tag" role="listitem">Tibbiyot</span>
+          <span class="keyword-tag" role="listitem">Energiya tejamkorlik</span>
+          <span class="keyword-tag" role="listitem">Elektronika</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi">doi.org/10.5281/zenodo.17683829</span>
+          <a href="maqola.html?id=12" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            To'liq ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 13 -->
+      <article class="research-card reveal" role="listitem" data-lang="uz" data-title="ekologik toza texnologiyalar rivojlantirish barqaror">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-uz">O'zbek</span>
+          <span class="research-conference">Ilmiy tadqiqotlar jurnali · ISSN: 3060-4818</span>
+        </div>
+        <h2 class="research-title">EKOLOGIK TOZA TEXNOLOGIYALARNI RIVOJLANTIRISH</h2>
+        <p class="research-abstract">Ushbu maqolada zamonaviy sanoat va jamiyat taraqqiyotida ekologik xavfsiz texnologiyalarni joriy etishning ahamiyati yoritilgan. Atrof-muhitni muhofaza qilish, tabiiy resurslardan oqilona foydalanish hamda zararli chiqindilarni kamaytirishga qaratilgan innovatsion yondashuvlar tahlil qilingan.</p>
+        <div class="research-keywords" role="list" aria-label="Kalit so'zlar">
+          <span class="keyword-tag" role="listitem">Barqaror rivojlanish</span>
+          <span class="keyword-tag" role="listitem">Yashil energetika</span>
+          <span class="keyword-tag" role="listitem">Ekologiya</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi">doi.org/10.5281/zenodo.20302786</span>
+          <a href="maqola.html?id=13" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            To'liq ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 14 -->
+      <article class="research-card reveal reveal-delay-1" role="listitem" data-lang="uz" data-title="texnologiya fani o'qituvchi tayyorlik">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-uz">O'zbek</span>
+          <span class="research-conference">PEDAGOGS Research Journal · ISSN: 2181-3027</span>
+        </div>
+        <h2 class="research-title">TEXNOLOGIYA FANI O'QITUVCHISI O'QUV JARAYONIGA TAYYORGARLIGI</h2>
+        <p class="research-abstract">Mazkur maqolada texnologiya fani o'qituvchisining bugungi o'zgaruvchan ta'lim tizimidagi o'rni va uning zimmasidagi ma'naviy-huquqiy mas'uliyatlar doirasi tahlil qilinadi. Muallif o'qituvchini shunchaki dars beruvchi mutaxassis emas, balki o'quvchi xarakterini mehnat orqali shakllantiruvchi murabbiy sifatida ko'rsatib beradi.</p>
+        <div class="research-keywords" role="list" aria-label="Kalit so'zlar">
+          <span class="keyword-tag" role="listitem">Pedagogik etika</span>
+          <span class="keyword-tag" role="listitem">Mehnat tarbiyasi</span>
+          <span class="keyword-tag" role="listitem">O'qituvchi mahorati</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi">ISSN: 2181-3027 · SJIF: 5.449</span>
+          <a href="maqola.html?id=14" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            To'liq ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 15 -->
+      <article class="research-card reveal reveal-delay-2" role="listitem" data-lang="uz" data-title="o'quvchilar texnik tafakkur rivojlantirish">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-uz">O'zbek</span>
+          <span class="research-conference">TADQIQOTLAR Journal</span>
+        </div>
+        <h2 class="research-title">O'QUVCHILARDA TEXNIK TAFAKKURNI RIVOJLANTIRISH YO'LLARI</h2>
+        <p class="research-abstract">Mazkur maqolada o'quvchilarda texnik tafakkurni rivojlantirishning pedagogik asoslari va samarali usullari yoritilgan. Texnik tafakkur o'quvchilarning texnika va texnologiyaga oid bilimlarini chuqurlashtirish, amaliy ko'nikmalarini shakllantirish hamda ijodiy yondashuvini rivojlantirishda muhim ahamiyatga ega.</p>
+        <div class="research-keywords" role="list" aria-label="Kalit so'zlar">
+          <span class="keyword-tag" role="listitem">Texnik tafakkur</span>
+          <span class="keyword-tag" role="listitem">Loyihaviy faoliyat</span>
+          <span class="keyword-tag" role="listitem">Innovatsion metodlar</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi">TADQIQOTLAR Journal</span>
+          <a href="maqola.html?id=15" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            To'liq ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 16 -->
+      <article class="research-card reveal" role="listitem" data-lang="en" data-title="current state technological education problems">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-en">English</span>
+          <span class="research-conference">ILM-FAN VA INNOVATSIYA Konferensiyasi</span>
+        </div>
+        <h2 class="research-title">CURRENT STATE AND EXISTING PROBLEMS OF TECHNOLOGICAL EDUCATION</h2>
+        <p class="research-abstract">This article analyzes the current state of technological education, its stages of development, and its role in the education system. It also examines the main problems encountered in organizing technological education, including the adequacy of material and technical resources, lack of modern equipment and resources.</p>
+        <div class="research-keywords" role="list" aria-label="Keywords">
+          <span class="keyword-tag" role="listitem">Technological education</span>
+          <span class="keyword-tag" role="listitem">Innovation</span>
+          <span class="keyword-tag" role="listitem">Practical skills</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi">doi.org/10.5281/zenodo.19841646</span>
+          <a href="maqola.html?id=16" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            Ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 17 -->
+      <article class="research-card reveal reveal-delay-1" role="listitem" data-lang="en" data-title="historical development technology education secondary schools">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-en">English</span>
+          <span class="research-conference">ILM-FAN VA INNOVATSIYA Konferensiyasi</span>
+        </div>
+        <h2 class="research-title">HISTORICAL DEVELOPMENT AND PROSPECTS OF TECHNOLOGY EDUCATION IN GENERAL SECONDARY SCHOOLS</h2>
+        <p class="research-abstract">This article analyzes the formation, historical stages of development, and current condition of technology education in general secondary schools. It explains how the subject initially emerged as labor education focused on manual skills and gradually evolved through the integration of scientific and technological advancements.</p>
+        <div class="research-keywords" role="list" aria-label="Keywords">
+          <span class="keyword-tag" role="listitem">Technology education</span>
+          <span class="keyword-tag" role="listitem">Historical development</span>
+          <span class="keyword-tag" role="listitem">STEAM</span>
+          <span class="keyword-tag" role="listitem">Digital skills</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi">doi.org/10.5281/zenodo.19842066</span>
+          <a href="maqola.html?id=17" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            Ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 18 -->
+      <article class="research-card reveal reveal-delay-2" role="listitem" data-lang="en" data-title="formation infrastructure digital technologies modern methods">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-en">English</span>
+          <span class="research-conference">YOSH OLIMLAR Respublika Konferensiyasi</span>
+        </div>
+        <h2 class="research-title">FORMATION OF INFRASTRUCTURE IN TECHNOLOGICAL EDUCATION THROUGH THE INTRODUCTION OF DIGITAL TECHNOLOGIES AND MODERN METHODS</h2>
+        <p class="research-abstract">This article discusses the formation of educational infrastructure through the integration of digital technologies and modern teaching methods in technological education. It analyzes the effective use of information and communication technologies (ICT), interactive teaching approaches, project-based learning.</p>
+        <div class="research-keywords" role="list" aria-label="Keywords">
+          <span class="keyword-tag" role="listitem">Digital technologies</span>
+          <span class="keyword-tag" role="listitem">Educational infrastructure</span>
+          <span class="keyword-tag" role="listitem">ICT</span>
+          <span class="keyword-tag" role="listitem">Project-based learning</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi">doi.org/10.5281/zenodo.19842163</span>
+          <a href="maqola.html?id=18" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            Ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 19 -->
+      <article class="research-card reveal" role="listitem" data-lang="en" data-title="technology education methodology other subjects interdisciplinary">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-en">English</span>
+          <span class="research-conference">YOSH OLIMLAR Respublika Konferensiyasi</span>
+        </div>
+        <h2 class="research-title">THE RELATIONSHIP OF TECHNOLOGY EDUCATION METHODOLOGY WITH OTHER SUBJECTS</h2>
+        <p class="research-abstract">This article discusses the interconnection between the methodology of technology education and other academic subjects, as well as its importance in the educational process. It analyzes how integration with subjects such as pedagogy, psychology, physics, and mathematics helps to develop students' knowledge and practical skills.</p>
+        <div class="research-keywords" role="list" aria-label="Keywords">
+          <span class="keyword-tag" role="listitem">Technology education</span>
+          <span class="keyword-tag" role="listitem">Interdisciplinary</span>
+          <span class="keyword-tag" role="listitem">Integration</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi">doi.org/10.5281/zenodo.19841734</span>
+          <a href="maqola.html?id=19" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            Ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 20 -->
+      <article class="research-card reveal reveal-delay-1" role="listitem" data-lang="en" data-title="ways choosing educational methods pedagogical">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-en">English</span>
+          <span class="research-conference">ZDAF Konferensiyasi</span>
+        </div>
+        <h2 class="research-title">WAYS OF CHOOSING EDUCATIONAL METHODS</h2>
+        <p class="research-abstract">This article explores theoretical and practical aspects of selecting teaching methods. It emphasizes the need to consider students' age, knowledge level, topic complexity, and lesson objectives. Modern pedagogical approaches, innovative and interactive methods, and interdisciplinary integration are discussed.</p>
+        <div class="research-keywords" role="list" aria-label="Keywords">
+          <span class="keyword-tag" role="listitem">Educational methods</span>
+          <span class="keyword-tag" role="listitem">Method selection</span>
+          <span class="keyword-tag" role="listitem">Interactive methods</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi">doi.org/10.5281/zenodo.19842257</span>
+          <a href="maqola.html?id=20" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            Ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 21 -->
+      <article class="research-card reveal reveal-delay-2" role="listitem" data-lang="en" data-title="impact online education traditional schooling blended">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-en">English</span>
+          <span class="research-conference">ZDIF Konferensiyasi</span>
+        </div>
+        <h2 class="research-title">THE IMPACT OF ONLINE EDUCATION ON TRADITIONAL SCHOOLING</h2>
+        <p class="research-abstract">This article analyzes the influence of online education on traditional schooling. It investigates both benefits and challenges of digital learning integration, examining effects on students' academic performance, motivation, and social development. The study also discusses strategies for effectively combining online and traditional learning.</p>
+        <div class="research-keywords" role="list" aria-label="Keywords">
+          <span class="keyword-tag" role="listitem">Online education</span>
+          <span class="keyword-tag" role="listitem">Blended learning</span>
+          <span class="keyword-tag" role="listitem">Student engagement</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi">doi.org/10.5281/zenodo.19842305</span>
+          <a href="maqola.html?id=21" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            Ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 22 -->
+      <article class="research-card reveal" role="listitem" data-lang="uz" data-title="sanoat energiya tejamkor texnologiyalar ahamiyati">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
+          <span class="research-lang lang-uz">O'zbek</span>
+          <span class="research-conference">NizomiyMPU Conference 2026</span>
+        </div>
+        <h2 class="research-title">SANOATDA ENERGIYA TEJAMKOR TEXNOLOGIYALARDAN FOYDALANISHNING AHAMIYATI</h2>
+        <p class="research-abstract">Bu maqolada sanoat sohasida energiya tejamkor texnologiyalardan foydalanishning ahamiyati va ularning zamonaviy ishlab chiqarish jarayonlaridagi o'rni muhokama qilinadi. Bugungi dunyoda energiya resurslaridan samarali foydalanish muhim masalalardan biri bo'lib, u iqtisodiy rivojlanishga va atrof-muhit barqarorligiga bevosita ta'sir ko'rsatadi.</p>
+        <div class="research-keywords" role="list" aria-label="Kalit so'zlar">
+          <span class="keyword-tag" role="listitem">Energiya tejamkorligi</span>
+          <span class="keyword-tag" role="listitem">Sanoat texnologiyalari</span>
+          <span class="keyword-tag" role="listitem">Barqaror rivojlanish</span>
+        </div>
+        <div class="research-footer">
+          <span class="research-doi">NizomiyMPU Conference 2026</span>
+          <a href="maqola.html?id=22" class="btn-article" aria-label="Maqolani to'liq ko'rish">
+            To'liq ko'rish
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- No results -->
+    <div id="no-results" class="empty-state hidden" aria-live="polite" role="status">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <h3 style="font-size: var(--fs-h4); color: var(--color-text); margin-bottom: 8px;">Natija topilmadi</h3>
+      <p style="color: var(--color-text-secondary);">Boshqa kalit so'z bilan qidirib ko'ring</p>
+    </div>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="logo-dot"></span>Zulxumor Amangeldiyeva</div>
+        <p class="footer-desc">Nizomiy nomidagi O'zMPU · 3-kurs talabasi · Yosh tadqiqotchi</p>
+      </div>
+      <div>
+        <div class="footer-heading">Navigatsiya</div>
+        <nav class="footer-links" role="navigation">
+          <a href="../index.html" class="footer-link">Bosh sahifa</a>
+          <a href="maqolalar.html" class="footer-link">Ilmiy maqolalar</a>
+          <a href="sertifikatlar.html" class="footer-link">Sertifikatlar</a>
+          <a href="galereya.html" class="footer-link">Galereya</a>
+        </nav>
+      </div>
+      <div>
+        <div class="footer-heading">Aloqa</div>
+        <div class="footer-links">
+          <a href="mailto:amangeldiyevazuliy@gmail.com" class="footer-link">Email</a>
+          <a href="https://t.me/amangeldiyeva_zulxumor" target="_blank" rel="noopener noreferrer" class="footer-link">Telegram</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2026 Zulxumor Amangeldiyeva</span>
+      <button class="footer-back-top" aria-label="Tepaga qaytish" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+        Tepaga
+      </button>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Header
+  const header = document.getElementById('header');
+  const hamburger = document.getElementById('hamburger');
+  const mobileNav = document.getElementById('mobile-nav');
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 40) { header.classList.remove('transparent'); header.classList.add('solid'); }
+    else { header.classList.add('transparent'); header.classList.remove('solid'); }
+  }, { passive: true });
+  if (window.scrollY > 40) { header.classList.remove('transparent'); header.classList.add('solid'); }
+  else header.classList.add('solid'); // solid from top on inner pages
+
+  hamburger.addEventListener('click', () => {
+    const open = mobileNav.classList.toggle('open');
+    hamburger.classList.toggle('open', open);
+    hamburger.setAttribute('aria-expanded', open);
+  });
+
+  // Reveal
+  const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); revealObserver.unobserve(entry.target); } });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+  // Search & Filter
+  const searchInput = document.getElementById('search-input');
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const cards = document.querySelectorAll('#research-grid .research-card');
+  const noResults = document.getElementById('no-results');
+  const countNum = document.getElementById('count-num');
+
+  let currentFilter = 'all';
+  let currentSearch = '';
+
+  function filterCards() {
+    let visible = 0;
+    cards.forEach(card => {
+      const lang = card.dataset.lang;
+      const title = (card.dataset.title || '') + ' ' + (card.querySelector('.research-title')?.textContent || '');
+      const matchesLang = currentFilter === 'all' || lang === currentFilter;
+      const matchesSearch = !currentSearch || title.toLowerCase().includes(currentSearch.toLowerCase());
+      if (matchesLang && matchesSearch) {
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    countNum.textContent = visible;
+    noResults.classList.toggle('hidden', visible > 0);
+  }
+
+  searchInput.addEventListener('input', e => {
+    currentSearch = e.target.value;
+    filterCards();
+  });
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed', 'true');
+      currentFilter = btn.dataset.filter;
+      filterCards();
+    });
+  });
+
+  // Initialize
+  header.classList.add('solid');
+  header.classList.remove('transparent');
+</script>
+
+</body>
+</html>
